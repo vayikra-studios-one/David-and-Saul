@@ -1,0 +1,75 @@
+/*
+ * Vayikra design tokens.
+ * Dark-first by design: the app commits to a single night-sky look,
+ * so colours are defined once on :root and never swapped by theme.
+ */
+:root {
+  color-scheme: dark;
+
+  /* Ground */
+  --ink-0: #06080a;
+  --bg: #0a0d10;
+  --bg-raised: #10151a;
+  --glass: rgba(16, 21, 26, 0.72);
+  --glass-strong: rgba(12, 16, 20, 0.9);
+
+  /* Lines */
+  --line: rgba(186, 214, 228, 0.11);
+  --line-strong: rgba(186, 214, 228, 0.22);
+
+  /* Text */
+  --text: #ebe8e1;
+  --text-2: #c9cfd4;
+  --text-3: #959fa9;
+
+  /* Accent: cyan. The app's one highlight colour: selection, interaction and location */
+  --accent: #7dd3e6;
+  --accent-soft: rgba(125, 211, 230, 0.14);
+  --accent-line: rgba(125, 211, 230, 0.38);
+
+  /* Family charts: men blue, women the rose of the research PDFs */
+  --male: #5b9be6;
+  --male-fill: rgba(91, 155, 230, 0.13);
+  --male-text: #d9e8fb;
+  --male-caption: #93b8e2;
+  --female: #b54a73;
+  --female-fill: rgba(181, 74, 115, 0.2);
+  --female-text: #f5cbda;
+  --female-caption: #df93ae;
+
+  /* Game-only warm counterpoint: Saul, danger, pursuit */
+  --ember: #e2734f;
+  --ember-soft: rgba(226, 115, 79, 0.14);
+
+  /* Question difficulty */
+  --easy: #5fd08a;
+  --normal: #f2cf4a;
+  --hard: #ef5a52;
+
+  /* Terrain for the atlas */
+  --land: #151b20;
+  --land-edge: rgba(125, 211, 230, 0.34);
+  --water: #080b0e;
+
+  /* Type */
+  /* Headings and display text: IBM Plex Sans, the same family as the body, set larger. */
+  --font-display: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --fs-micro: 11px;
+  --fs-small: 13px;
+  --fs-body: 15px;
+  --fs-lead: 17px;
+  --fs-h3: 22px;
+  --fs-h2: clamp(30px, 9cqi, 40px);
+  --fs-h1: clamp(52px, 20cqi, 96px);
+
+  /* Space */
+  --gutter: 20px;
+  --radius: 14px;
+  --radius-sm: 8px;
+  --nav-h: 64px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

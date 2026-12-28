@@ -1,0 +1,152 @@
+{
+ "game": {
+  "id": "david-vs-saul",
+  "title": "David and Saul",
+  "kicker": "The Escape",
+  "summary": "A seven-level side-scrolling chase through Judah and Philistia. What you know about the story decides whether Saul catches you.",
+  "status": "playable",
+  "people": [
+   "david",
+   "saul",
+   "michal",
+   "samuel",
+   "jonathan",
+   "ahimelech",
+   "achish",
+   "gad",
+   "abiathar",
+   "abishai"
+  ],
+  "places": [
+   "gibeah",
+   "ramah",
+   "naioth",
+   "nob",
+   "gath",
+   "adullam",
+   "moab",
+   "hereth",
+   "keilah",
+   "ziph",
+   "maon",
+   "en-gedi",
+   "ziklag"
+  ]
+ },
+ "places": {
+  "gibeah": {
+   "id": "gibeah",
+   "name": "Gibeah"
+  },
+  "ramah": {
+   "id": "ramah",
+   "name": "Ramah"
+  },
+  "naioth": {
+   "id": "naioth",
+   "name": "Naioth"
+  },
+  "nob": {
+   "id": "nob",
+   "name": "Nob"
+  },
+  "gath": {
+   "id": "gath",
+   "name": "Gath"
+  },
+  "adullam": {
+   "id": "adullam",
+   "name": "Cave of Adullam"
+  },
+  "en-gedi": {
+   "id": "en-gedi",
+   "name": "En-gedi"
+  },
+  "moab": {
+   "id": "moab",
+   "name": "Moab"
+  },
+  "hereth": {
+   "id": "hereth",
+   "name": "Forest of Hereth"
+  },
+  "keilah": {
+   "id": "keilah",
+   "name": "Keilah"
+  },
+  "ziph": {
+   "id": "ziph",
+   "name": "Wilderness of Ziph"
+  },
+  "maon": {
+   "id": "maon",
+   "name": "Wilderness of Maon"
+  },
+  "ziklag": {
+   "id": "ziklag",
+   "name": "Ziklag"
+  }
+ },
+ "events": {
+  "ev-saul-javelin": {
+   "id": "ev-saul-javelin",
+   "title": "Saul's javelin"
+  },
+  "ev-michal-window": {
+   "id": "ev-michal-window",
+   "title": "Michal lets David down through a window"
+  },
+  "ev-naioth": {
+   "id": "ev-naioth",
+   "title": "Refuge with Samuel at Naioth"
+  },
+  "ev-jonathan-arrows": {
+   "id": "ev-jonathan-arrows",
+   "title": "Jonathan and the arrows"
+  },
+  "ev-nob-bread": {
+   "id": "ev-nob-bread",
+   "title": "The bread of the Presence at Nob"
+  },
+  "ev-gath-madness": {
+   "id": "ev-gath-madness",
+   "title": "Feigned madness at Gath"
+  },
+  "ev-cave-adullam": {
+   "id": "ev-cave-adullam",
+   "title": "The cave of Adullam"
+  },
+  "ev-parents-moab": {
+   "id": "ev-parents-moab",
+   "title": "Parents sheltered in Moab"
+  },
+  "ev-gad-hereth": {
+   "id": "ev-gad-hereth",
+   "title": "Gad sends David to Hereth"
+  },
+  "ev-keilah-rescue": {
+   "id": "ev-keilah-rescue",
+   "title": "Rescue of Keilah"
+  },
+  "ev-ziph-jonathan": {
+   "id": "ev-ziph-jonathan",
+   "title": "Jonathan at Horesh"
+  },
+  "ev-maon-escape": {
+   "id": "ev-maon-escape",
+   "title": "The Rock of Escape"
+  },
+  "ev-engedi-robe": {
+   "id": "ev-engedi-robe",
+   "title": "The robe at En-gedi"
+  },
+  "ev-spear-jug": {
+   "id": "ev-spear-jug",
+   "title": "The spear and the water jug"
+  },
+  "ev-ziklag": {
+   "id": "ev-ziklag",
+   "title": "Ziklag"
+  }
+ }
+}

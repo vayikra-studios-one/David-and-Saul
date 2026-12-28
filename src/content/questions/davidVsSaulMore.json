@@ -1,0 +1,2412 @@
+{
+ "gameTitle": "David and Saul — more questions",
+ "note": "Added December 2026: more questions on the lives of David and Saul and the people around them, so each playthrough brings new ones. Each has its Bible reference (NKJV wording).",
+ "questionBank": [
+  {
+   "id": "E121",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "How many smooth stones did David choose from the brook before facing Goliath?",
+   "options": [
+    "Three",
+    "Five",
+    "Seven"
+   ],
+   "correctAnswer": "Five",
+   "ref": "1 Samuel 17:40"
+  },
+  {
+   "id": "E122",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Where did David put the stones he chose from the brook?",
+   "options": [
+    "In his shepherd's bag",
+    "In a leather sack of grain",
+    "In Saul's helmet"
+   ],
+   "correctAnswer": "In his shepherd's bag",
+   "ref": "1 Samuel 17:40"
+  },
+  {
+   "id": "E123",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "David wore King Saul's armor when he went out to fight Goliath.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "False",
+   "ref": "1 Samuel 17:38-39"
+  },
+  {
+   "id": "E124",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "In which valley did Israel face Goliath and the Philistines?",
+   "options": [
+    "The Valley of Jezreel",
+    "The Valley of Elah",
+    "The Kidron Valley"
+   ],
+   "correctAnswer": "The Valley of Elah",
+   "ref": "1 Samuel 17:2"
+  },
+  {
+   "id": "E125",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Goliath wore a bronze helmet and a coat of mail.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 17:5"
+  },
+  {
+   "id": "E126",
+   "difficulty": "EASY",
+   "type": "FILL_BLANK",
+   "question": "Samuel was told, \"Man looks at the outward appearance, but the LORD looks at the ------.\"",
+   "options": [
+    "face",
+    "heart",
+    "hands"
+   ],
+   "correctAnswer": "heart",
+   "ref": "1 Samuel 16:7"
+  },
+  {
+   "id": "E127",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Which of Jesse's sons did Samuel first think must be the LORD's anointed?",
+   "options": [
+    "Eliab",
+    "Shammah",
+    "Abinadab"
+   ],
+   "correctAnswer": "Eliab",
+   "ref": "1 Samuel 16:6"
+  },
+  {
+   "id": "E128",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "David was described as ruddy, with bright eyes and a good-looking appearance.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 16:12"
+  },
+  {
+   "id": "E129",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "What did Samuel use to anoint David among his brothers?",
+   "options": [
+    "A horn of oil",
+    "A cup of wine",
+    "A bowl of water"
+   ],
+   "correctAnswer": "A horn of oil",
+   "ref": "1 Samuel 16:13"
+  },
+  {
+   "id": "E130",
+   "difficulty": "EASY",
+   "type": "FILL_BLANK",
+   "question": "After Samuel anointed him, the Spirit of the LORD came upon ------ from that day forward.",
+   "options": [
+    "Jesse",
+    "David",
+    "Eliab"
+   ],
+   "correctAnswer": "David",
+   "ref": "1 Samuel 16:13"
+  },
+  {
+   "id": "E131",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Who said to Goliath, \"You come to me with a sword, but I come to you in the name of the LORD of hosts\"?",
+   "options": [
+    "Saul",
+    "Jonathan",
+    "David"
+   ],
+   "correctAnswer": "David",
+   "ref": "1 Samuel 17:45"
+  },
+  {
+   "id": "E132",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Where did the stone from David's sling strike Goliath?",
+   "options": [
+    "His knee",
+    "His forehead",
+    "His chest"
+   ],
+   "correctAnswer": "His forehead",
+   "ref": "1 Samuel 17:49"
+  },
+  {
+   "id": "E133",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Jonathan loved David as his own soul.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 18:1"
+  },
+  {
+   "id": "E134",
+   "difficulty": "EASY",
+   "type": "FILL_BLANK",
+   "question": "Saul's daughter ------ loved David.",
+   "options": [
+    "Merab",
+    "Michal",
+    "Abigail"
+   ],
+   "correctAnswer": "Michal",
+   "ref": "1 Samuel 18:20"
+  },
+  {
+   "id": "E135",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Samuel died while Saul was still king.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 25:1"
+  },
+  {
+   "id": "E136",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Where was Samuel buried?",
+   "options": [
+    "At his home in Ramah",
+    "At Shiloh",
+    "At Bethlehem"
+   ],
+   "correctAnswer": "At his home in Ramah",
+   "ref": "1 Samuel 25:1"
+  },
+  {
+   "id": "E137",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Why would David not harm Saul when he had the chance?",
+   "options": [
+    "Saul was the LORD's anointed",
+    "Saul was too well guarded",
+    "Saul had paid him gold"
+   ],
+   "correctAnswer": "Saul was the LORD's anointed",
+   "ref": "1 Samuel 24:6"
+  },
+  {
+   "id": "E138",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Abigail brought food to David and his men to turn him away from attacking Nabal's household.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 25:18-31"
+  },
+  {
+   "id": "E139",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "What was the name of Nabal's wife?",
+   "options": [
+    "Michal",
+    "Abigail",
+    "Ahinoam"
+   ],
+   "correctAnswer": "Abigail",
+   "ref": "1 Samuel 25:3"
+  },
+  {
+   "id": "E140",
+   "difficulty": "EASY",
+   "type": "FILL_BLANK",
+   "question": "Nabal was very rich: he had three thousand ------ and a thousand goats.",
+   "options": [
+    "sheep",
+    "camels",
+    "horses"
+   ],
+   "correctAnswer": "sheep",
+   "ref": "1 Samuel 25:2"
+  },
+  {
+   "id": "E141",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "On which mountain did Saul and his sons die in battle against the Philistines?",
+   "options": [
+    "Mount Carmel",
+    "Mount Gilboa",
+    "Mount Hermon"
+   ],
+   "correctAnswer": "Mount Gilboa",
+   "ref": "1 Samuel 31:1-2"
+  },
+  {
+   "id": "E142",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Saul died peacefully of old age in his own house.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "False",
+   "ref": "1 Samuel 31:4"
+  },
+  {
+   "id": "E143",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "How did David respond to the news that Saul and Jonathan had died?",
+   "options": [
+    "He held a feast",
+    "He mourned, wept and fasted",
+    "He went straight to war"
+   ],
+   "correctAnswer": "He mourned, wept and fasted",
+   "ref": "2 Samuel 1:11-12"
+  },
+  {
+   "id": "E144",
+   "difficulty": "EASY",
+   "type": "FILL_BLANK",
+   "question": "David was ------ years old when he began to reign.",
+   "options": [
+    "twenty",
+    "thirty",
+    "forty"
+   ],
+   "correctAnswer": "thirty",
+   "ref": "2 Samuel 5:4"
+  },
+  {
+   "id": "E145",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "David brought the Ark of the Covenant up to Jerusalem with shouting and the sound of the trumpet.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 6:15"
+  },
+  {
+   "id": "E146",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Who was Mephibosheth's father?",
+   "options": [
+    "Saul",
+    "Jonathan",
+    "Ziba"
+   ],
+   "correctAnswer": "Jonathan",
+   "ref": "2 Samuel 4:4"
+  },
+  {
+   "id": "E147",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "David showed kindness to Mephibosheth for the sake of his father, Jonathan.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 9:1, 7"
+  },
+  {
+   "id": "E148",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "How did the women of Israel greet Saul and David after Goliath was killed?",
+   "options": [
+    "With gifts of gold",
+    "Singing and dancing with tambourines",
+    "By throwing palm branches"
+   ],
+   "correctAnswer": "Singing and dancing with tambourines",
+   "ref": "1 Samuel 18:6"
+  },
+  {
+   "id": "E149",
+   "difficulty": "EASY",
+   "type": "FILL_BLANK",
+   "question": "Saul ------ David from that day forward, because the women gave David ten thousands.",
+   "options": [
+    "eyed",
+    "honoured",
+    "obeyed"
+   ],
+   "correctAnswer": "eyed",
+   "ref": "1 Samuel 18:8-9"
+  },
+  {
+   "id": "E150",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Who was David's great-grandmother, a woman from Moab?",
+   "options": [
+    "Rahab",
+    "Naomi",
+    "Ruth"
+   ],
+   "correctAnswer": "Ruth",
+   "ref": "Ruth 4:13-17"
+  },
+  {
+   "id": "E151",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "David's grandfather was Obed, the son of Boaz and Ruth.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "Ruth 4:17"
+  },
+  {
+   "id": "E152",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Who commanded David's army for most of his reign?",
+   "options": [
+    "Abner",
+    "Joab",
+    "Amasa"
+   ],
+   "correctAnswer": "Joab",
+   "ref": "2 Samuel 8:16"
+  },
+  {
+   "id": "E153",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Joab, Abishai and Asahel were brothers.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 2:18"
+  },
+  {
+   "id": "E154",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "What did God tell David he would not be the one to build?",
+   "options": [
+    "A palace for himself",
+    "A house (temple) for the LORD",
+    "A wall around Jerusalem"
+   ],
+   "correctAnswer": "A house (temple) for the LORD",
+   "ref": "2 Samuel 7:5, 12-13"
+  },
+  {
+   "id": "E155",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "What did David say when Nathan told him, \"You are the man\"?",
+   "options": [
+    "\"I have sinned against the LORD.\"",
+    "\"Leave my house.\"",
+    "\"Who told you this?\""
+   ],
+   "correctAnswer": "\"I have sinned against the LORD.\"",
+   "ref": "2 Samuel 12:13"
+  },
+  {
+   "id": "E156",
+   "difficulty": "EASY",
+   "type": "FILL_BLANK",
+   "question": "David wrote, \"The LORD is my ------; I shall not want.\"",
+   "options": [
+    "king",
+    "shepherd",
+    "rock"
+   ],
+   "correctAnswer": "shepherd",
+   "ref": "Psalm 23:1"
+  },
+  {
+   "id": "E157",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Saul lived in the town of Gibeah.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 10:26"
+  },
+  {
+   "id": "E158",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Who was king of the Philistine city of Gath when David fled there?",
+   "options": [
+    "Achish",
+    "Agag",
+    "Hiram"
+   ],
+   "correctAnswer": "Achish",
+   "ref": "1 Samuel 21:10"
+  },
+  {
+   "id": "E159",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Who came to David at the cave of Adullam?",
+   "options": [
+    "His brothers and all his father's house",
+    "The Philistine army",
+    "Saul's priests"
+   ],
+   "correctAnswer": "His brothers and all his father's house",
+   "ref": "1 Samuel 22:1"
+  },
+  {
+   "id": "E160",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "When Saul told his servants to kill David, Jonathan spoke up for David.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 19:1-4"
+  },
+  {
+   "id": "E161",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Who said to David, \"Go in peace... The LORD be between you and me\"?",
+   "options": [
+    "Samuel",
+    "Jonathan",
+    "Abner"
+   ],
+   "correctAnswer": "Jonathan",
+   "ref": "1 Samuel 20:42"
+  },
+  {
+   "id": "E162",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "David became king over all Israel after Ish-bosheth died.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 5:1-3"
+  },
+  {
+   "id": "E163",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Eliab, Abinadab and Shammah were David's older brothers who went to fight in Saul's army.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 17:13"
+  },
+  {
+   "id": "E164",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "What did Saul first say when David offered to fight Goliath?",
+   "options": [
+    "\"You are not able; you are a youth.\"",
+    "\"Take my sword and go.\"",
+    "\"Bring me your father.\""
+   ],
+   "correctAnswer": "\"You are not able; you are a youth.\"",
+   "ref": "1 Samuel 17:33"
+  },
+  {
+   "id": "E165",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "David spared Saul's life twice.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 24 and 26"
+  },
+  {
+   "id": "E166",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "What did Saul call David after David spared his life in the cave?",
+   "options": [
+    "My son David",
+    "My servant",
+    "My brother"
+   ],
+   "correctAnswer": "My son David",
+   "ref": "1 Samuel 24:16"
+  },
+  {
+   "id": "E167",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Saul admitted, \"I have played the fool,\" after David spared him a second time.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 26:21"
+  },
+  {
+   "id": "E168",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Who went down with David into Saul's camp at night?",
+   "options": [
+    "Joab",
+    "Abishai",
+    "Jonathan"
+   ],
+   "correctAnswer": "Abishai",
+   "ref": "1 Samuel 26:6-7"
+  },
+  {
+   "id": "E169",
+   "difficulty": "EASY",
+   "type": "FILL_BLANK",
+   "question": "David's song for Saul and Jonathan says they were swifter than eagles and stronger than ------.",
+   "options": [
+    "lions",
+    "bulls",
+    "horses"
+   ],
+   "correctAnswer": "lions",
+   "ref": "2 Samuel 1:23"
+  },
+  {
+   "id": "E170",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Jonathan's son Mephibosheth was lame in both his feet.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 9:13"
+  },
+  {
+   "id": "E171",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "David began to reign at thirty and reigned forty years. How old was he at the end of his reign?",
+   "options": [
+    "Sixty",
+    "Seventy",
+    "Eighty"
+   ],
+   "correctAnswer": "Seventy",
+   "ref": "2 Samuel 5:4"
+  },
+  {
+   "id": "E172",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Nathan told David that one of his sons would build a house for the LORD's name.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 7:12-13"
+  },
+  {
+   "id": "E173",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Which stronghold did David take that became known as the City of David?",
+   "options": [
+    "The stronghold of Adullam",
+    "The stronghold of Zion",
+    "The fortress of Gath"
+   ],
+   "correctAnswer": "The stronghold of Zion",
+   "ref": "2 Samuel 5:7, 9"
+  },
+  {
+   "id": "E174",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Saul set David over the men of war, and it pleased all the people.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 18:5"
+  },
+  {
+   "id": "E175",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "What did Goliath dare Israel to do?",
+   "options": [
+    "Send one man to fight him",
+    "Surrender at once",
+    "Pay him gold"
+   ],
+   "correctAnswer": "Send one man to fight him",
+   "ref": "1 Samuel 17:8-10"
+  },
+  {
+   "id": "E176",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "All of Saul's soldiers were dismayed and greatly afraid when they heard Goliath.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 17:11"
+  },
+  {
+   "id": "E177",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "What did Saul ask Abner as David went out to fight Goliath?",
+   "options": [
+    "\"Whose son is this youth?\"",
+    "\"Where is my spear?\"",
+    "\"Who will bring me water?\""
+   ],
+   "correctAnswer": "\"Whose son is this youth?\"",
+   "ref": "1 Samuel 17:55"
+  },
+  {
+   "id": "E178",
+   "difficulty": "EASY",
+   "type": "FILL_BLANK",
+   "question": "David told Jonathan, \"There is but a ------ between me and death.\"",
+   "options": [
+    "step",
+    "river",
+    "wall"
+   ],
+   "correctAnswer": "step",
+   "ref": "1 Samuel 20:3"
+  },
+  {
+   "id": "E179",
+   "difficulty": "EASY",
+   "type": "TRUE_FALSE",
+   "question": "Jesse, David's father, had eight sons.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 17:12"
+  },
+  {
+   "id": "E180",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "From which tribe of Israel did David come?",
+   "options": [
+    "Benjamin",
+    "Judah",
+    "Levi"
+   ],
+   "correctAnswer": "Judah",
+   "ref": "1 Samuel 17:12; Ruth 4:11-22"
+  },
+  {
+   "id": "E181",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "Where did Samuel live and judge Israel?",
+   "options": [
+    "Ramah",
+    "Jericho",
+    "Dan"
+   ],
+   "correctAnswer": "Ramah",
+   "ref": "1 Samuel 7:17"
+  },
+  {
+   "id": "E182",
+   "difficulty": "EASY",
+   "type": "MCQ",
+   "question": "What troubled Saul after the Spirit of the LORD left him?",
+   "options": [
+    "A distressing spirit",
+    "A long sleep",
+    "Blindness"
+   ],
+   "correctAnswer": "A distressing spirit",
+   "ref": "1 Samuel 16:14"
+  },
+  {
+   "id": "N161",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "How many times did David escape when Saul threw his spear at him in 1 Samuel 18?",
+   "options": [
+    "Once",
+    "Twice",
+    "Five times"
+   ],
+   "correctAnswer": "Twice",
+   "ref": "1 Samuel 18:11"
+  },
+  {
+   "id": "N162",
+   "difficulty": "NORMAL",
+   "type": "FILL_BLANK",
+   "question": "Joab, Abishai and Asahel were the sons of David's sister ------.",
+   "options": [
+    "Zeruiah",
+    "Maacah",
+    "Haggith"
+   ],
+   "correctAnswer": "Zeruiah",
+   "ref": "2 Samuel 2:18; 1 Chronicles 2:16"
+  },
+  {
+   "id": "N163",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What did Samuel take to Bethlehem as the reason for his visit, so that Saul would not suspect him?",
+   "options": [
+    "A heifer to sacrifice",
+    "A scroll of the law",
+    "A gift of silver"
+   ],
+   "correctAnswer": "A heifer to sacrifice",
+   "ref": "1 Samuel 16:2"
+  },
+  {
+   "id": "N164",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "Which prophet told David to leave the stronghold and go into the land of Judah?",
+   "options": [
+    "Nathan",
+    "Gad",
+    "Samuel"
+   ],
+   "correctAnswer": "Gad",
+   "ref": "1 Samuel 22:5"
+  },
+  {
+   "id": "N165",
+   "difficulty": "NORMAL",
+   "type": "FILL_BLANK",
+   "question": "Merab, Saul's older daughter, was given in marriage to ------ the Meholathite.",
+   "options": [
+    "Adriel",
+    "Palti",
+    "Abner"
+   ],
+   "correctAnswer": "Adriel",
+   "ref": "1 Samuel 18:19"
+  },
+  {
+   "id": "N166",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "Who put Agag, king of the Amalekites, to death?",
+   "options": [
+    "Saul",
+    "Samuel",
+    "Doeg"
+   ],
+   "correctAnswer": "Samuel",
+   "ref": "1 Samuel 15:32-33"
+  },
+  {
+   "id": "N167",
+   "difficulty": "NORMAL",
+   "type": "FILL_BLANK",
+   "question": "Samuel told Saul, \"To obey is better than ------.\"",
+   "options": [
+    "sacrifice",
+    "gold",
+    "victory"
+   ],
+   "correctAnswer": "sacrifice",
+   "ref": "1 Samuel 15:22"
+  },
+  {
+   "id": "N168",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "When Samuel turned to leave, Saul seized the edge of his robe and it tore.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 15:27"
+  },
+  {
+   "id": "N169",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What did Samuel say Saul's tearing of his robe showed?",
+   "options": [
+    "The LORD had torn the kingdom from Saul",
+    "Samuel was angry with the people",
+    "Saul was stronger than Samuel"
+   ],
+   "correctAnswer": "The LORD had torn the kingdom from Saul",
+   "ref": "1 Samuel 15:28"
+  },
+  {
+   "id": "N170",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "After Saul spared the Amalekites, Samuel went no more to see Saul until the day of his death.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 15:35"
+  },
+  {
+   "id": "N171",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What did Jonathan eat that broke his father's oath?",
+   "options": [
+    "Honey",
+    "Figs",
+    "Bread"
+   ],
+   "correctAnswer": "Honey",
+   "ref": "1 Samuel 14:27"
+  },
+  {
+   "id": "N172",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "The people rescued Jonathan from being put to death because of his father's oath.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 14:45"
+  },
+  {
+   "id": "N173",
+   "difficulty": "NORMAL",
+   "type": "FILL_BLANK",
+   "question": "David asked Saul, \"Whom do you pursue? A dead dog? A ------?\"",
+   "options": [
+    "flea",
+    "sparrow",
+    "fox"
+   ],
+   "correctAnswer": "flea",
+   "ref": "1 Samuel 24:14"
+  },
+  {
+   "id": "N174",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "In the cave, David's men urged him to kill Saul, saying the LORD had delivered his enemy into his hand.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 24:4"
+  },
+  {
+   "id": "N175",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "Who strengthened David's hand in God at Horesh in the Wilderness of Ziph?",
+   "options": [
+    "Samuel",
+    "Jonathan",
+    "Abiathar"
+   ],
+   "correctAnswer": "Jonathan",
+   "ref": "1 Samuel 23:16"
+  },
+  {
+   "id": "N176",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "At Horesh, Jonathan told David, \"You shall be king over Israel, and I shall be next to you.\"",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 23:17"
+  },
+  {
+   "id": "N177",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What was Nabal doing when David sent his young men to him?",
+   "options": [
+    "Shearing his sheep",
+    "Harvesting wheat",
+    "Building a wall"
+   ],
+   "correctAnswer": "Shearing his sheep",
+   "ref": "1 Samuel 25:2-4"
+  },
+  {
+   "id": "N178",
+   "difficulty": "NORMAL",
+   "type": "FILL_BLANK",
+   "question": "Nabal answered David's men, \"Who is David, and who is the son of ------?\"",
+   "options": [
+    "Jesse",
+    "Kish",
+    "Ner"
+   ],
+   "correctAnswer": "Jesse",
+   "ref": "1 Samuel 25:10"
+  },
+  {
+   "id": "N179",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "Abigail told her husband Nabal about her gift to David before she set out.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "False",
+   "ref": "1 Samuel 25:19"
+  },
+  {
+   "id": "N180",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "When did Abigail tell Nabal what she had done?",
+   "options": [
+    "In the morning, when the wine had gone out of him",
+    "As soon as she returned home",
+    "She never told him"
+   ],
+   "correctAnswer": "In the morning, when the wine had gone out of him",
+   "ref": "1 Samuel 25:36-37"
+  },
+  {
+   "id": "N181",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "Besides Abigail, David also married Ahinoam of Jezreel.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 25:43"
+  },
+  {
+   "id": "N182",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "On which hill was Saul camped when David took his spear and water jug?",
+   "options": [
+    "The hill of Hachilah",
+    "The hill of Moreh",
+    "Mount Carmel"
+   ],
+   "correctAnswer": "The hill of Hachilah",
+   "ref": "1 Samuel 26:1-3"
+  },
+  {
+   "id": "N183",
+   "difficulty": "NORMAL",
+   "type": "FILL_BLANK",
+   "question": "David called out to ------, Saul's commander, rebuking him for not guarding the king.",
+   "options": [
+    "Abner",
+    "Doeg",
+    "Joab"
+   ],
+   "correctAnswer": "Abner",
+   "ref": "1 Samuel 26:14-16"
+  },
+  {
+   "id": "N184",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "When David took Saul's spear and jug, a deep sleep from the LORD had fallen on the camp.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 26:12"
+  },
+  {
+   "id": "N185",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "How long did David live in the country of the Philistines?",
+   "options": [
+    "Three months",
+    "One year and four months",
+    "Seven years"
+   ],
+   "correctAnswer": "One year and four months",
+   "ref": "1 Samuel 27:7"
+  },
+  {
+   "id": "N186",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "From Ziklag, David raided the Geshurites, the Girzites and the Amalekites.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 27:8"
+  },
+  {
+   "id": "N187",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "David's two wives were taken captive when Ziklag was raided.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 30:5"
+  },
+  {
+   "id": "N188",
+   "difficulty": "NORMAL",
+   "type": "FILL_BLANK",
+   "question": "When his own men spoke of stoning him, David strengthened himself in the ------ his God.",
+   "options": [
+    "LORD",
+    "sword",
+    "army"
+   ],
+   "correctAnswer": "LORD",
+   "ref": "1 Samuel 30:6"
+  },
+  {
+   "id": "N189",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What did David's men give the starving Egyptian they found in the field?",
+   "options": [
+    "Bread, water, figs and raisins",
+    "Wine and roasted meat",
+    "Milk and honey"
+   ],
+   "correctAnswer": "Bread, water, figs and raisins",
+   "ref": "1 Samuel 30:11-12"
+  },
+  {
+   "id": "N190",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "Under what kind of tree did the men of Jabesh bury the bones of Saul and his sons?",
+   "options": [
+    "A tamarisk tree",
+    "An oak tree",
+    "A cedar tree"
+   ],
+   "correctAnswer": "A tamarisk tree",
+   "ref": "1 Samuel 31:13"
+  },
+  {
+   "id": "N191",
+   "difficulty": "NORMAL",
+   "type": "FILL_BLANK",
+   "question": "After burying Saul and his sons, the men of Jabesh fasted ------ days.",
+   "options": [
+    "three",
+    "seven",
+    "forty"
+   ],
+   "correctAnswer": "seven",
+   "ref": "1 Samuel 31:13"
+  },
+  {
+   "id": "N192",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "Where did Abner make Saul's son Ish-bosheth king?",
+   "options": [
+    "Mahanaim",
+    "Hebron",
+    "Gibeah"
+   ],
+   "correctAnswer": "Mahanaim",
+   "ref": "2 Samuel 2:8-9"
+  },
+  {
+   "id": "N193",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "Asahel was as swift on his feet as a wild gazelle.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 2:18"
+  },
+  {
+   "id": "N194",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "How did Abner kill Asahel?",
+   "options": [
+    "With the blunt end of his spear",
+    "With an arrow",
+    "With a sword in a duel"
+   ],
+   "correctAnswer": "With the blunt end of his spear",
+   "ref": "2 Samuel 2:23"
+  },
+  {
+   "id": "N195",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "Which of David's sons born at Hebron was his firstborn?",
+   "options": [
+    "Absalom",
+    "Amnon",
+    "Solomon"
+   ],
+   "correctAnswer": "Amnon",
+   "ref": "2 Samuel 3:2"
+  },
+  {
+   "id": "N196",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "Who was the mother of David's son Adonijah?",
+   "options": [
+    "Haggith",
+    "Bathsheba",
+    "Abigail"
+   ],
+   "correctAnswer": "Haggith",
+   "ref": "2 Samuel 3:4"
+  },
+  {
+   "id": "N197",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "Joab killed Abner in the gateway of Hebron.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 3:27"
+  },
+  {
+   "id": "N198",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "How old was Mephibosheth when his nurse fell while fleeing and he became lame?",
+   "options": [
+    "One",
+    "Five",
+    "Twelve"
+   ],
+   "correctAnswer": "Five",
+   "ref": "2 Samuel 4:4"
+  },
+  {
+   "id": "N199",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "Whom did the Jebusites say would be enough to keep David out of Jerusalem?",
+   "options": [
+    "The blind and the lame",
+    "Their women and children",
+    "A few old men"
+   ],
+   "correctAnswer": "The blind and the lame",
+   "ref": "2 Samuel 5:6"
+  },
+  {
+   "id": "N200",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What did David call the place where the LORD broke through his enemies like a breakthrough of water?",
+   "options": [
+    "Baal Perazim",
+    "Perez Uzzah",
+    "Ebenezer"
+   ],
+   "correctAnswer": "Baal Perazim",
+   "ref": "2 Samuel 5:20"
+  },
+  {
+   "id": "N201",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What signal did the LORD give David to attack the Philistines in the second battle?",
+   "options": [
+    "The sound of marching in the tops of the mulberry trees",
+    "A cloud by day",
+    "A clap of thunder"
+   ],
+   "correctAnswer": "The sound of marching in the tops of the mulberry trees",
+   "ref": "2 Samuel 5:23-24"
+  },
+  {
+   "id": "N202",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "Uzzah and Ahio drove the new cart that carried the Ark.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 6:3"
+  },
+  {
+   "id": "N203",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "How did David first try to bring the Ark to Jerusalem?",
+   "options": [
+    "On a new cart",
+    "On the priests' shoulders",
+    "By boat on the Jordan"
+   ],
+   "correctAnswer": "On a new cart",
+   "ref": "2 Samuel 6:3"
+  },
+  {
+   "id": "N204",
+   "difficulty": "NORMAL",
+   "type": "FILL_BLANK",
+   "question": "David named the place Perez ------, after the LORD's outburst against the man who touched the Ark.",
+   "options": [
+    "Uzzah",
+    "Uriah",
+    "Uzziah"
+   ],
+   "correctAnswer": "Uzzah",
+   "ref": "2 Samuel 6:8"
+  },
+  {
+   "id": "N205",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What did David wear as he danced before the LORD?",
+   "options": [
+    "A linen ephod",
+    "His royal robes",
+    "Sackcloth"
+   ],
+   "correctAnswer": "A linen ephod",
+   "ref": "2 Samuel 6:14"
+  },
+  {
+   "id": "N206",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "Michal, Saul's daughter, had no children to the day of her death.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 6:23"
+  },
+  {
+   "id": "N207",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What did Nathan first say when David spoke of building a house for the Ark?",
+   "options": [
+    "\"Go, do all that is in your heart.\"",
+    "\"You must never build it.\"",
+    "\"Ask Samuel first.\""
+   ],
+   "correctAnswer": "\"Go, do all that is in your heart.\"",
+   "ref": "2 Samuel 7:2-3"
+  },
+  {
+   "id": "N208",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What did Hanun, king of Ammon, do to David's messengers?",
+   "options": [
+    "Shaved off half their beards and cut their garments",
+    "Put them in prison",
+    "Sold them as slaves"
+   ],
+   "correctAnswer": "Shaved off half their beards and cut their garments",
+   "ref": "2 Samuel 10:4"
+  },
+  {
+   "id": "N209",
+   "difficulty": "NORMAL",
+   "type": "FILL_BLANK",
+   "question": "David told his shamed messengers to wait at ------ until their beards had grown.",
+   "options": [
+    "Jericho",
+    "Bethel",
+    "Hebron"
+   ],
+   "correctAnswer": "Jericho",
+   "ref": "2 Samuel 10:5"
+  },
+  {
+   "id": "N210",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What name did the LORD give Solomon through the prophet Nathan?",
+   "options": [
+    "Jedidiah",
+    "Jehoshaphat",
+    "Jeroboam"
+   ],
+   "correctAnswer": "Jedidiah",
+   "ref": "2 Samuel 12:24-25"
+  },
+  {
+   "id": "N211",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "What did David take from the head of the king of Rabbah?",
+   "options": [
+    "A crown weighing a talent of gold",
+    "A ring of silver",
+    "A bronze helmet"
+   ],
+   "correctAnswer": "A crown weighing a talent of gold",
+   "ref": "2 Samuel 12:30"
+  },
+  {
+   "id": "N212",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "Absalom set up a pillar for himself in the King's Valley because he had no son to keep his name.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 18:18"
+  },
+  {
+   "id": "N213",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "Where did David go across the Jordan when he fled from Absalom?",
+   "options": [
+    "Mahanaim",
+    "Jericho",
+    "Gath"
+   ],
+   "correctAnswer": "Mahanaim",
+   "ref": "2 Samuel 17:24"
+  },
+  {
+   "id": "N214",
+   "difficulty": "NORMAL",
+   "type": "FILL_BLANK",
+   "question": "David asked his commanders to deal ------ with the young man Absalom, for his sake.",
+   "options": [
+    "gently",
+    "firmly",
+    "quickly"
+   ],
+   "correctAnswer": "gently",
+   "ref": "2 Samuel 18:5"
+  },
+  {
+   "id": "N215",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "Where was the battle fought against Absalom's army?",
+   "options": [
+    "In the woods of Ephraim",
+    "In the Valley of Elah",
+    "On Mount Gilboa"
+   ],
+   "correctAnswer": "In the woods of Ephraim",
+   "ref": "2 Samuel 18:6"
+  },
+  {
+   "id": "N216",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "Shimei asked David's forgiveness when David came back over the Jordan.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 19:18-20"
+  },
+  {
+   "id": "N217",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "In his last words, David is called \"the sweet psalmist of Israel.\"",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 23:1"
+  },
+  {
+   "id": "N218",
+   "difficulty": "NORMAL",
+   "type": "TRUE_FALSE",
+   "question": "Before he died, David told Solomon, \"Be strong, therefore, and prove yourself a man.\"",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Kings 2:1-2"
+  },
+  {
+   "id": "N219",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "Where was David buried?",
+   "options": [
+    "In the City of David",
+    "In Hebron",
+    "In Bethlehem"
+   ],
+   "correctAnswer": "In the City of David",
+   "ref": "1 Kings 2:10"
+  },
+  {
+   "id": "N220",
+   "difficulty": "NORMAL",
+   "type": "MCQ",
+   "question": "In which feast was David's empty seat noticed at Saul's table?",
+   "options": [
+    "The New Moon",
+    "Passover",
+    "The Feast of Tabernacles"
+   ],
+   "correctAnswer": "The New Moon",
+   "ref": "1 Samuel 20:5, 24-27"
+  },
+  {
+   "id": "H121",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Where did Saul set up a monument for himself after the battle with the Amalekites?",
+   "options": [
+    "Carmel",
+    "Gilgal",
+    "Ramah"
+   ],
+   "correctAnswer": "Carmel",
+   "ref": "1 Samuel 15:12"
+  },
+  {
+   "id": "H122",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Nabal was descended from the house of whom?",
+   "options": [
+    "Caleb",
+    "Benjamin",
+    "Edom"
+   ],
+   "correctAnswer": "Caleb",
+   "ref": "1 Samuel 25:3"
+  },
+  {
+   "id": "H123",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Where did the Philistines camp before their last battle against Saul?",
+   "options": [
+    "Shunem",
+    "Gath",
+    "Michmash"
+   ],
+   "correctAnswer": "Shunem",
+   "ref": "1 Samuel 28:4"
+  },
+  {
+   "id": "H124",
+   "difficulty": "HARD",
+   "type": "FILL_BLANK",
+   "question": "Agag came to Samuel cautiously and said, \"Surely the bitterness of ------ is past.\"",
+   "options": [
+    "death",
+    "war",
+    "exile"
+   ],
+   "correctAnswer": "death",
+   "ref": "1 Samuel 15:32"
+  },
+  {
+   "id": "H125",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Where did Samuel hack Agag in pieces before the LORD?",
+   "options": [
+    "Gilgal",
+    "Ramah",
+    "Mizpah"
+   ],
+   "correctAnswer": "Gilgal",
+   "ref": "1 Samuel 15:33"
+  },
+  {
+   "id": "H126",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "What was the name of Saul's wife?",
+   "options": [
+    "Ahinoam, the daughter of Ahimaaz",
+    "Rizpah, the daughter of Aiah",
+    "Merab, the daughter of Kish"
+   ],
+   "correctAnswer": "Ahinoam, the daughter of Ahimaaz",
+   "ref": "1 Samuel 14:50"
+  },
+  {
+   "id": "H127",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Which son of Saul is named with Jonathan and Malchishua in 1 Samuel 14:49?",
+   "options": [
+    "Jishui",
+    "Asahel",
+    "Ahio"
+   ],
+   "correctAnswer": "Jishui",
+   "ref": "1 Samuel 14:49"
+  },
+  {
+   "id": "H128",
+   "difficulty": "HARD",
+   "type": "FILL_BLANK",
+   "question": "The shaft of Goliath's spear was like a weaver's ------.",
+   "options": [
+    "beam",
+    "loom",
+    "shuttle"
+   ],
+   "correctAnswer": "beam",
+   "ref": "1 Samuel 17:7"
+  },
+  {
+   "id": "H129",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "How much did Goliath's bronze coat of mail weigh?",
+   "options": [
+    "Six hundred shekels",
+    "One thousand shekels",
+    "Five thousand shekels"
+   ],
+   "correctAnswer": "Five thousand shekels",
+   "ref": "1 Samuel 17:5"
+  },
+  {
+   "id": "H130",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "How much did the iron head of Goliath's spear weigh?",
+   "options": [
+    "Six hundred shekels",
+    "Two hundred shekels",
+    "Five thousand shekels"
+   ],
+   "correctAnswer": "Six hundred shekels",
+   "ref": "1 Samuel 17:7"
+  },
+  {
+   "id": "H131",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "The Philistines camped at Ephes Dammim, between which two towns?",
+   "options": [
+    "Sochoh and Azekah",
+    "Gath and Ekron",
+    "Hebron and Ziph"
+   ],
+   "correctAnswer": "Sochoh and Azekah",
+   "ref": "1 Samuel 17:1"
+  },
+  {
+   "id": "H132",
+   "difficulty": "HARD",
+   "type": "TRUE_FALSE",
+   "question": "The elders of Bethlehem trembled when Samuel came to their town to anoint a king.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 16:4"
+  },
+  {
+   "id": "H133",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Who was Jesse's third son, who passed before Samuel after Eliab and Abinadab?",
+   "options": [
+    "Shammah",
+    "Nethanel",
+    "Ozem"
+   ],
+   "correctAnswer": "Shammah",
+   "ref": "1 Samuel 16:8-9"
+  },
+  {
+   "id": "H134",
+   "difficulty": "HARD",
+   "type": "FILL_BLANK",
+   "question": "Saul's servant described David as skillful in playing, a mighty man of valor, a man of war, ------ in speech, and handsome.",
+   "options": [
+    "prudent",
+    "slow",
+    "loud"
+   ],
+   "correctAnswer": "prudent",
+   "ref": "1 Samuel 16:18"
+  },
+  {
+   "id": "H135",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "With whom did David leave his supplies before running to the battle line?",
+   "options": [
+    "The keeper of the supplies",
+    "Saul's armor-bearer",
+    "His brother Eliab"
+   ],
+   "correctAnswer": "The keeper of the supplies",
+   "ref": "1 Samuel 17:22"
+  },
+  {
+   "id": "H136",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Where did David put Goliath's armor after the battle?",
+   "options": [
+    "In his tent",
+    "In the temple of Dagon",
+    "In Saul's house"
+   ],
+   "correctAnswer": "In his tent",
+   "ref": "1 Samuel 17:54"
+  },
+  {
+   "id": "H137",
+   "difficulty": "HARD",
+   "type": "TRUE_FALSE",
+   "question": "Saul gave his daughter Merab to David, as he had promised.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "False",
+   "ref": "1 Samuel 18:17-19"
+  },
+  {
+   "id": "H138",
+   "difficulty": "HARD",
+   "type": "FILL_BLANK",
+   "question": "Saul said of Michal, \"I will give her to him, that she may be a ------ to him.\"",
+   "options": [
+    "snare",
+    "blessing",
+    "servant"
+   ],
+   "correctAnswer": "snare",
+   "ref": "1 Samuel 18:21"
+  },
+  {
+   "id": "H139",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Beside which stone did Jonathan tell David to wait for the sign of the arrows?",
+   "options": [
+    "The stone Ezel",
+    "The stone Ebenezer",
+    "The stone of Zoheleth"
+   ],
+   "correctAnswer": "The stone Ezel",
+   "ref": "1 Samuel 20:19"
+  },
+  {
+   "id": "H140",
+   "difficulty": "HARD",
+   "type": "FILL_BLANK",
+   "question": "When Jonathan defended David at the New Moon meal, Saul threw his ------ at Jonathan.",
+   "options": [
+    "spear",
+    "sword",
+    "cup"
+   ],
+   "correctAnswer": "spear",
+   "ref": "1 Samuel 20:33"
+  },
+  {
+   "id": "H141",
+   "difficulty": "HARD",
+   "type": "TRUE_FALSE",
+   "question": "Ahimelech the priest was afraid when he met David at Nob.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 21:1"
+  },
+  {
+   "id": "H142",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "What did David do before Achish to make himself seem mad?",
+   "options": [
+    "Scratched on the doors of the gate and let saliva run down his beard",
+    "Tore his clothes and shouted at the guards",
+    "Lay in the road and refused to eat"
+   ],
+   "correctAnswer": "Scratched on the doors of the gate and let saliva run down his beard",
+   "ref": "1 Samuel 21:13"
+  },
+  {
+   "id": "H143",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Where did David go when the prophet Gad told him to leave the stronghold?",
+   "options": [
+    "The forest of Hereth",
+    "En Gedi",
+    "Ziklag"
+   ],
+   "correctAnswer": "The forest of Hereth",
+   "ref": "1 Samuel 22:5"
+  },
+  {
+   "id": "H144",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "After leaving Keilah, in which wilderness did David stay in the mountain strongholds?",
+   "options": [
+    "The Wilderness of Ziph",
+    "The Wilderness of Paran",
+    "The Wilderness of Shur"
+   ],
+   "correctAnswer": "The Wilderness of Ziph",
+   "ref": "1 Samuel 23:13-14"
+  },
+  {
+   "id": "H145",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "In which wilderness did Saul nearly surround David before news of a Philistine raid called him away?",
+   "options": [
+    "Maon",
+    "Ziph",
+    "Paran"
+   ],
+   "correctAnswer": "Maon",
+   "ref": "1 Samuel 23:24-28"
+  },
+  {
+   "id": "H146",
+   "difficulty": "HARD",
+   "type": "FILL_BLANK",
+   "question": "Saul searched for David near En Gedi, at the Rocks of the ------ Goats.",
+   "options": [
+    "Wild",
+    "Mountain",
+    "White"
+   ],
+   "correctAnswer": "Wild",
+   "ref": "1 Samuel 24:2"
+  },
+  {
+   "id": "H147",
+   "difficulty": "HARD",
+   "type": "TRUE_FALSE",
+   "question": "David's heart troubled him after he cut off the corner of Saul's robe.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 24:5"
+  },
+  {
+   "id": "H148",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "What did David thank Abigail for keeping him from?",
+   "options": [
+    "Shedding blood and avenging himself with his own hand",
+    "Leaving Judah for Moab",
+    "Fighting the Philistines"
+   ],
+   "correctAnswer": "Shedding blood and avenging himself with his own hand",
+   "ref": "1 Samuel 25:32-33"
+  },
+  {
+   "id": "H149",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Besides Abishai, whom did David ask to go down with him into Saul's camp?",
+   "options": [
+    "Ahimelech the Hittite",
+    "Uriah the Hittite",
+    "Joab"
+   ],
+   "correctAnswer": "Ahimelech the Hittite",
+   "ref": "1 Samuel 26:6"
+  },
+  {
+   "id": "H150",
+   "difficulty": "HARD",
+   "type": "FILL_BLANK",
+   "question": "David said Saul had come out to seek him \"as when one hunts a ------ in the mountains.\"",
+   "options": [
+    "partridge",
+    "deer",
+    "lion"
+   ],
+   "correctAnswer": "partridge",
+   "ref": "1 Samuel 26:20"
+  },
+  {
+   "id": "H151",
+   "difficulty": "HARD",
+   "type": "TRUE_FALSE",
+   "question": "Because Achish gave David Ziklag, it belonged to the kings of Judah from then on.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 27:6"
+  },
+  {
+   "id": "H152",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Where did David tell Achish he had been raiding?",
+   "options": [
+    "The south of Judah, of the Jerahmeelites and of the Kenites",
+    "The coast of Tyre and Sidon",
+    "The land of Moab"
+   ],
+   "correctAnswer": "The south of Judah, of the Jerahmeelites and of the Kenites",
+   "ref": "1 Samuel 27:10"
+  },
+  {
+   "id": "H153",
+   "difficulty": "HARD",
+   "type": "TRUE_FALSE",
+   "question": "On his raids from Ziklag, David left no one alive to bring news to Gath.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "1 Samuel 27:11"
+  },
+  {
+   "id": "H154",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "How did the medium of Endor describe the figure she saw coming up?",
+   "options": [
+    "An old man covered with a mantle",
+    "A young warrior with a sword",
+    "A king wearing a crown"
+   ],
+   "correctAnswer": "An old man covered with a mantle",
+   "ref": "1 Samuel 28:14"
+  },
+  {
+   "id": "H155",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "On which day did David and his men reach Ziklag and find it burned?",
+   "options": [
+    "The third day",
+    "The seventh day",
+    "The tenth day"
+   ],
+   "correctAnswer": "The third day",
+   "ref": "1 Samuel 30:1"
+  },
+  {
+   "id": "H156",
+   "difficulty": "HARD",
+   "type": "TRUE_FALSE",
+   "question": "The Amalekites killed the women and children they captured at Ziklag.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "False",
+   "ref": "1 Samuel 30:2"
+  },
+  {
+   "id": "H157",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "How long had the Egyptian slave gone without food or water when David found him?",
+   "options": [
+    "Three days and three nights",
+    "One day",
+    "Seven days"
+   ],
+   "correctAnswer": "Three days and three nights",
+   "ref": "1 Samuel 30:12"
+  },
+  {
+   "id": "H158",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "According to 1 Samuel, where did the Philistines put Saul's armor?",
+   "options": [
+    "In the temple of the Ashtoreths",
+    "In the house of Dagon at Ashdod",
+    "In Achish's palace at Gath"
+   ],
+   "correctAnswer": "In the temple of the Ashtoreths",
+   "ref": "1 Samuel 31:10"
+  },
+  {
+   "id": "H159",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "How old was Ish-bosheth when he began to reign over Israel?",
+   "options": [
+    "Twenty",
+    "Thirty",
+    "Forty"
+   ],
+   "correctAnswer": "Forty",
+   "ref": "2 Samuel 2:10"
+  },
+  {
+   "id": "H160",
+   "difficulty": "HARD",
+   "type": "FILL_BLANK",
+   "question": "Ish-bosheth reigned over Israel for ------ years.",
+   "options": [
+    "two",
+    "seven",
+    "twelve"
+   ],
+   "correctAnswer": "two",
+   "ref": "2 Samuel 2:10"
+  },
+  {
+   "id": "H161",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "What was the field at Gibeon called after the young men of Abner and Joab killed one another?",
+   "options": [
+    "Helkath Hazzurim",
+    "Ebenezer",
+    "Perez Uzzah"
+   ],
+   "correctAnswer": "Helkath Hazzurim",
+   "ref": "2 Samuel 2:16"
+  },
+  {
+   "id": "H162",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Rechab and Baanah, who killed Ish-bosheth, were sons of Rimmon from which town?",
+   "options": [
+    "Beeroth",
+    "Bethel",
+    "Bethlehem"
+   ],
+   "correctAnswer": "Beeroth",
+   "ref": "2 Samuel 4:2"
+  },
+  {
+   "id": "H163",
+   "difficulty": "HARD",
+   "type": "TRUE_FALSE",
+   "question": "David buried Ish-bosheth's head in Abner's tomb in Hebron.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 4:12"
+  },
+  {
+   "id": "H164",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Which son born to David at Hebron was the son of Abigail?",
+   "options": [
+    "Chileab",
+    "Ithream",
+    "Shephatiah"
+   ],
+   "correctAnswer": "Chileab",
+   "ref": "2 Samuel 3:3"
+  },
+  {
+   "id": "H165",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Who was the mother of David's son Ithream?",
+   "options": [
+    "Eglah",
+    "Abital",
+    "Haggith"
+   ],
+   "correctAnswer": "Eglah",
+   "ref": "2 Samuel 3:5"
+  },
+  {
+   "id": "H166",
+   "difficulty": "HARD",
+   "type": "FILL_BLANK",
+   "question": "When David took the stronghold of Zion, Joab went up first and became ------.",
+   "options": [
+    "chief",
+    "priest",
+    "scribe"
+   ],
+   "correctAnswer": "chief",
+   "ref": "1 Chronicles 11:6"
+  },
+  {
+   "id": "H167",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "How often did those carrying the Ark stop so David could sacrifice an ox and a fatted sheep?",
+   "options": [
+    "After every six paces",
+    "After every mile",
+    "At every town"
+   ],
+   "correctAnswer": "After every six paces",
+   "ref": "2 Samuel 6:13"
+  },
+  {
+   "id": "H168",
+   "difficulty": "HARD",
+   "type": "TRUE_FALSE",
+   "question": "After the Ark came to Jerusalem, David gave every Israelite a loaf of bread, a piece of meat and a cake of raisins.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 6:19"
+  },
+  {
+   "id": "H169",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "In whose house was Mephibosheth living at Lo Debar?",
+   "options": [
+    "Machir the son of Ammiel",
+    "Barzillai the Gileadite",
+    "Ziba the servant"
+   ],
+   "correctAnswer": "Machir the son of Ammiel",
+   "ref": "2 Samuel 9:4"
+  },
+  {
+   "id": "H170",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "How many sons and servants did Ziba have?",
+   "options": [
+    "Fifteen sons and twenty servants",
+    "Seven sons and ten servants",
+    "Twelve sons and forty servants"
+   ],
+   "correctAnswer": "Fifteen sons and twenty servants",
+   "ref": "2 Samuel 9:10"
+  },
+  {
+   "id": "H171",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "What was the name of Mephibosheth's young son?",
+   "options": [
+    "Mica",
+    "Chimham",
+    "Ahio"
+   ],
+   "correctAnswer": "Mica",
+   "ref": "2 Samuel 9:12"
+  },
+  {
+   "id": "H172",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Who commanded Hadadezer's army when David fought the Syrians at Helam?",
+   "options": [
+    "Shobach",
+    "Rezon",
+    "Hadad"
+   ],
+   "correctAnswer": "Shobach",
+   "ref": "2 Samuel 10:16-18"
+  },
+  {
+   "id": "H173",
+   "difficulty": "HARD",
+   "type": "FILL_BLANK",
+   "question": "Joab expected David to ask, \"Who struck ------? Was it not a woman who threw a millstone on him from the wall?\"",
+   "options": [
+    "Abimelech",
+    "Sisera",
+    "Eglon"
+   ],
+   "correctAnswer": "Abimelech",
+   "ref": "2 Samuel 11:21"
+  },
+  {
+   "id": "H174",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Who was Bathsheba's father?",
+   "options": [
+    "Eliam",
+    "Hushai",
+    "Nathan"
+   ],
+   "correctAnswer": "Eliam",
+   "ref": "2 Samuel 11:3"
+  },
+  {
+   "id": "H175",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Where were Absalom's sheepshearers when Amnon was killed at the feast?",
+   "options": [
+    "Baal Hazor, near Ephraim",
+    "Hebron",
+    "Geshur"
+   ],
+   "correctAnswer": "Baal Hazor, near Ephraim",
+   "ref": "2 Samuel 13:23"
+  },
+  {
+   "id": "H176",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Where did Absalom say he must go to pay a vow, when he began his revolt?",
+   "options": [
+    "Hebron",
+    "Bethlehem",
+    "Shiloh"
+   ],
+   "correctAnswer": "Hebron",
+   "ref": "2 Samuel 15:7-10"
+  },
+  {
+   "id": "H177",
+   "difficulty": "HARD",
+   "type": "TRUE_FALSE",
+   "question": "Two hundred men from Jerusalem went with Absalom to Hebron without knowing about his plot.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 15:11"
+  },
+  {
+   "id": "H178",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Where did Jonathan and Ahimaaz hide from Absalom's servants?",
+   "options": [
+    "In a well at Bahurim",
+    "In a cave at Adullam",
+    "In the tabernacle"
+   ],
+   "correctAnswer": "In a well at Bahurim",
+   "ref": "2 Samuel 17:18-19"
+  },
+  {
+   "id": "H179",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "How many men did Ahithophel ask to take to pursue David that night?",
+   "options": [
+    "Six hundred",
+    "Twelve thousand",
+    "Forty thousand"
+   ],
+   "correctAnswer": "Twelve thousand",
+   "ref": "2 Samuel 17:1"
+  },
+  {
+   "id": "H180",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Who brought beds, basins and food to David at Mahanaim, with Machir and Barzillai?",
+   "options": [
+    "Shobi the son of Nahash, of Rabbah",
+    "Hiram king of Tyre",
+    "Ittai the Gittite"
+   ],
+   "correctAnswer": "Shobi the son of Nahash, of Rabbah",
+   "ref": "2 Samuel 17:27-29"
+  },
+  {
+   "id": "H181",
+   "difficulty": "HARD",
+   "type": "TRUE_FALSE",
+   "question": "Ten of Joab's young armor-bearers surrounded Absalom and struck him.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correctAnswer": "True",
+   "ref": "2 Samuel 18:15"
+  },
+  {
+   "id": "H182",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "After Absalom died, whom did David promise to make commander in place of Joab?",
+   "options": [
+    "Amasa",
+    "Abishai",
+    "Benaiah"
+   ],
+   "correctAnswer": "Amasa",
+   "ref": "2 Samuel 19:13"
+  },
+  {
+   "id": "H183",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "How many men of Benjamin came with Shimei to meet David at the Jordan?",
+   "options": [
+    "One hundred",
+    "One thousand",
+    "Ten thousand"
+   ],
+   "correctAnswer": "One thousand",
+   "ref": "2 Samuel 19:16-17"
+  },
+  {
+   "id": "H184",
+   "difficulty": "HARD",
+   "type": "FILL_BLANK",
+   "question": "Sheba the son of Bichri blew a trumpet and cried, \"We have no ------ in David.\"",
+   "options": [
+    "share",
+    "king",
+    "friend"
+   ],
+   "correctAnswer": "share",
+   "ref": "2 Samuel 20:1"
+  },
+  {
+   "id": "H185",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Where did Adonijah hold his feast as he tried to become king?",
+   "options": [
+    "By the stone of Zoheleth, near En Rogel",
+    "At the Gihon spring",
+    "At Bethel"
+   ],
+   "correctAnswer": "By the stone of Zoheleth, near En Rogel",
+   "ref": "1 Kings 1:9"
+  },
+  {
+   "id": "H186",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "Who brought Adonijah's guests the news that Solomon had been made king?",
+   "options": [
+    "Jonathan the son of Abiathar",
+    "Ahimaaz the son of Zadok",
+    "Benaiah the son of Jehoiada"
+   ],
+   "correctAnswer": "Jonathan the son of Abiathar",
+   "ref": "1 Kings 1:42-43"
+  },
+  {
+   "id": "H187",
+   "difficulty": "HARD",
+   "type": "MCQ",
+   "question": "To which town did Solomon send Abiathar the priest?",
+   "options": [
+    "Anathoth",
+    "Shiloh",
+    "Nob"
+   ],
+   "correctAnswer": "Anathoth",
+   "ref": "1 Kings 2:26"
+  }
+ ]
+}

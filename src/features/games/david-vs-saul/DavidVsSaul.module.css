@@ -1,0 +1,504 @@
+/* David and Saul: the Route of the Flight. Full screen, over the chosen level's landscape. */
+
+.screen {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: #000;
+  color: var(--text);
+  container-type: inline-size;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    /* Dark behind the words, top left; clear elsewhere */
+    radial-gradient(85% 70% at 12% 18%, rgba(4, 6, 8, 0.8), rgba(4, 6, 8, 0.45) 45%, transparent 75%),
+    linear-gradient(180deg, rgba(4, 6, 8, 0.35) 0%, transparent 22%, transparent 82%, rgba(4, 6, 8, 0.55) 100%);
+}
+
+.scroll {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* The opening screen: the title at the top, the choices at the bottom */
+.first {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) 0 calc(18px + env(safe-area-inset-bottom, 0px));
+}
+
+.controls {
+  margin-top: auto;
+  display: grid;
+  gap: 14px;
+  padding: 24px var(--gutter) 0;
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  animation: rise 700ms 120ms var(--ease-out) both;
+}
+
+.controls .notice {
+  margin-top: 0;
+}
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 14px;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.iconBtn {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: rgba(6, 8, 10, 0.5);
+  color: var(--text-2);
+}
+
+.storyBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: rgba(6, 8, 10, 0.5);
+  color: var(--text);
+  font-size: var(--fs-small);
+}
+
+.hero {
+  display: grid;
+  gap: 14px;
+  padding: 20px var(--gutter) 8px;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  animation: rise 700ms var(--ease-out) both;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(16px); }
+}
+
+.title {
+  font-size: calc(clamp(46px, 11cqi, 104px) - 2px);
+  font-weight: 700;
+  line-height: 0.9;
+  text-shadow: 0 4px 30px rgba(0, 0, 0, 0.6);
+}
+
+.title em {
+  display: block;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 0.46em;
+  color: var(--accent);
+  margin-top: 6px;
+}
+
+.lead {
+  color: var(--text-2);
+  font-size: var(--fs-lead);
+  max-width: 56ch;
+}
+
+.quote {
+  margin: 4px 0 0;
+  padding-left: 16px;
+  border-left: 1px solid var(--ember);
+  display: grid;
+  gap: 6px;
+}
+
+.quote p {
+  font-family: var(--font-display);
+  font-size: clamp(20px, 4.4cqi, 28px);
+  line-height: 1.15;
+  max-width: 30ch;
+}
+
+.choose {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+  max-width: 520px;
+}
+
+/* ───────────── The route */
+
+.levelBtn {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 12px 22px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent-line);
+  background: rgba(125, 211, 230, 0.06);
+  color: var(--text);
+  font-size: var(--fs-body);
+  font-weight: 600;
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.levelBtn:hover,
+.levelBtnOn {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 0 18px rgba(125, 211, 230, 0.22);
+}
+
+.levelBtn svg {
+  color: var(--accent);
+}
+
+.levelBtn svg {
+  transition: transform 250ms var(--ease-out);
+  transform: rotate(90deg);
+}
+
+.levelBtnOn svg {
+  transform: rotate(-90deg);
+}
+
+.route {
+  scroll-margin-top: 12px;
+  padding: 20px 0 8px;
+  animation: rise 700ms 150ms var(--ease-out) both;
+}
+
+.routeHead {
+  display: grid;
+  gap: 6px;
+  padding: 0 var(--gutter);
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.routeTitle {
+  font-size: calc(clamp(28px, 6cqi, 40px) - 2px);
+  font-weight: 700;
+}
+
+.routeText {
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  max-width: 60ch;
+}
+
+.track {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 18px var(--gutter) 6px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.trackEnd {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.trackStops {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.trackStops::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 50%;
+  height: 1px;
+  background: var(--line-strong);
+}
+
+.stop {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: rgba(10, 13, 16, 0.85);
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  transition: all 220ms var(--ease-out);
+}
+
+.stopPast {
+  color: var(--text-2);
+  border-color: var(--accent-line);
+}
+
+.stopOn {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #062027;
+  font-weight: 700;
+  transform: scale(1.15);
+  box-shadow: 0 0 18px rgba(125, 211, 230, 0.6);
+}
+
+/* Horizontal: a level at the left edge and a third of the next showing (on a phone) */
+.rail {
+  --card: min(300px, calc((100cqi - var(--gutter) - 14px) * 0.75));
+  list-style: none;
+  --edge: max(var(--gutter), calc((100% - 1180px) / 2 + var(--gutter)));
+  margin: 14px 0 0;
+  padding: 10px calc(100% - var(--card) - var(--edge)) 20px var(--edge);
+  scroll-padding-left: var(--edge);
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+
+.rail::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  flex: none;
+  min-width: 0;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  width: var(--card);
+  scroll-snap-align: start;
+  display: grid;
+  align-content: start;
+  gap: 9px;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid var(--line-strong);
+  background: rgba(10, 13, 16, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  opacity: 0.55;
+  transform: scale(0.95);
+  transition: opacity 300ms, transform 300ms var(--ease-out), border-color 300ms;
+  cursor: pointer;
+}
+
+.cardOn {
+  opacity: 1;
+  transform: none;
+  border-color: var(--accent-line);
+  cursor: auto;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.cardNum {
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 0.9;
+  color: var(--text-3);
+}
+
+.cardOn .cardNum {
+  color: var(--accent);
+}
+
+.cardTitle {
+  font-size: 21px;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.mechanic {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+.difficulty {
+  display: flex;
+  gap: 3px;
+}
+
+.pip {
+  width: 14px;
+  height: 3px;
+  background: var(--line-strong);
+}
+
+.pipOn {
+  background: var(--accent);
+}
+
+.cardText {
+  color: var(--text-2);
+  font-size: var(--fs-small);
+}
+
+.cardEvents {
+  color: var(--text-2);
+  font-size: 12px;
+}
+
+.cardFoot {
+  margin-top: 4px;
+}
+
+.play {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent-line);
+  background: rgba(125, 211, 230, 0.06);
+  color: var(--text);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.play svg {
+  color: var(--accent);
+}
+
+.play.lit {
+  border-color: #ffd54a;
+  background: rgba(255, 213, 74, 0.16);
+  box-shadow: 0 0 0 2px #ffd54a, 0 0 22px 4px rgba(255, 205, 60, 0.6);
+  animation: lit 0.5s ease-out;
+}
+
+@keyframes lit {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .play.lit { animation: none; }
+}
+
+.play:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 0 18px rgba(125, 211, 230, 0.22);
+}
+
+.locked {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-3);
+  font-size: 12px;
+}
+
+/* ───────────── Footer */
+
+.footer {
+  width: 100%;
+  max-width: 1180px;
+  margin: auto auto 0;
+  padding: 24px var(--gutter) 0;
+}
+
+.completion {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  text-align: center;
+  padding: 28px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(10, 13, 16, 0.6);
+}
+
+.completionText {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 6cqi, 44px);
+}
+
+.notice {
+  margin-top: 18px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--text-3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero,
+  .route,
+  .levelBtn svg {
+    animation: none;
+  }
+}
+
+.routeHead > span {
+  color: var(--accent);
+}
+
+/* Everything in a card stays inside it: chips and references wrap */
+.card > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.card > span {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.choose > span {
+  color: var(--accent);
+}
+
+/* Save and the story / how-to button, side by side */
+.barRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

@@ -1,0 +1,28 @@
+{
+  "name": "david-and-saul",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "David and Saul: The Escape. A Vayikra Studios game, played in the VAYIKRa app.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p . && vite build",
+    "preview": "vite preview",
+    "test": "tsx scripts/test-game.ts && tsx scripts/test-music.ts && tsx scripts/simulate-level.ts"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.1.0"
+  }
+}

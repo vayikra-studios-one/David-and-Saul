@@ -1,0 +1,4660 @@
+{
+  "gameTitle": "David and Saul",
+  "version": "1.0",
+  "questionBank": [
+    {
+      "id": "E1",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who is the father of David?",
+      "options": [
+        "Boaz",
+        "Jesse",
+        "Samuel"
+      ],
+      "correctAnswer": "Jesse"
+    },
+    {
+      "id": "E2",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David was the first king of Israel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E3",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who anointed David as king while his older brothers stood by?",
+      "options": [
+        "Saul",
+        "Nathan",
+        "Samuel"
+      ],
+      "correctAnswer": "Samuel"
+    },
+    {
+      "id": "E4",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David killed Goliath using a sling and a stone.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E5",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Saul belonged to which tribe of Israel?",
+      "options": [
+        "Benjamin",
+        "Judah",
+        "Levi"
+      ],
+      "correctAnswer": "Benjamin"
+    },
+    {
+      "id": "E6",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "David played the ------ to soothe King Saul's troubled spirit.",
+      "options": [
+        "trumpet",
+        "drum",
+        "harp"
+      ],
+      "correctAnswer": "harp"
+    },
+    {
+      "id": "E7",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who was Jonathan's father?",
+      "options": [
+        "David",
+        "Samuel",
+        "Saul"
+      ],
+      "correctAnswer": "Saul"
+    },
+    {
+      "id": "E8",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Jonathan and David shared a close, covenant friendship.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E9",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What weapon did David use to strike down Goliath?",
+      "options": [
+        "Spear",
+        "Sword",
+        "Sling"
+      ],
+      "correctAnswer": "Sling"
+    },
+    {
+      "id": "E10",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "Samuel anointed David in front of his ------.",
+      "options": [
+        "army",
+        "brothers",
+        "enemies"
+      ],
+      "correctAnswer": "brothers"
+    },
+    {
+      "id": "E11",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who was Samuel's mother?",
+      "options": [
+        "Naomi",
+        "Sarah",
+        "Hannah"
+      ],
+      "correctAnswer": "Hannah"
+    },
+    {
+      "id": "E12",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Samuel was dedicated to serve the LORD at Shiloh from childhood.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E13",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Which priest raised young Samuel at Shiloh?",
+      "options": [
+        "Zadok",
+        "Ahimelech",
+        "Eli"
+      ],
+      "correctAnswer": "Eli"
+    },
+    {
+      "id": "E14",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "As a boy, Samuel heard the LORD calling his name while lying down in the ------.",
+      "options": [
+        "field",
+        "temple",
+        "mountain"
+      ],
+      "correctAnswer": "temple"
+    },
+    {
+      "id": "E15",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who was the giant Philistine champion David fought?",
+      "options": [
+        "Achish",
+        "Doeg",
+        "Goliath"
+      ],
+      "correctAnswer": "Goliath"
+    },
+    {
+      "id": "E16",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Goliath came from the Philistine city of Ashkelon.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E17",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What was David's occupation before he became a warrior and king?",
+      "options": [
+        "Farmer",
+        "Shepherd",
+        "Fisherman"
+      ],
+      "correctAnswer": "Shepherd"
+    },
+    {
+      "id": "E18",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "David was from the town of ------.",
+      "options": [
+        "Bethlehem",
+        "Jerusalem",
+        "Hebron"
+      ],
+      "correctAnswer": "Bethlehem"
+    },
+    {
+      "id": "E19",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Saul was anointed king by the prophet Samuel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E20",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who was Saul's father?",
+      "options": [
+        "Kish",
+        "Jesse",
+        "Ner"
+      ],
+      "correctAnswer": "Kish"
+    },
+    {
+      "id": "E21",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David was the oldest of Jesse's sons.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E22",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Which king of Israel succeeded Saul?",
+      "options": [
+        "Solomon",
+        "Ish-bosheth",
+        "David"
+      ],
+      "correctAnswer": "David"
+    },
+    {
+      "id": "E23",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "Solomon was known for building the ------ in Jerusalem.",
+      "options": [
+        "Wall",
+        "Palace",
+        "Temple"
+      ],
+      "correctAnswer": "Temple"
+    },
+    {
+      "id": "E24",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Solomon was the son of David and Michal.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E25",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who was David's close friend, the son of Saul?",
+      "options": [
+        "Abner",
+        "Jonathan",
+        "Joab"
+      ],
+      "correctAnswer": "Jonathan"
+    },
+    {
+      "id": "E26",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David reigned only over the tribe of Judah and never became king over all Israel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E27",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "As a shepherd, David killed a lion and a bear to protect his father's flock.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E28",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who was Solomon's father?",
+      "options": [
+        "David",
+        "Saul",
+        "Jonathan"
+      ],
+      "correctAnswer": "David"
+    },
+    {
+      "id": "E29",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "Nathan was a ------ who served in David's royal court.",
+      "options": [
+        "general",
+        "prophet",
+        "priest"
+      ],
+      "correctAnswer": "prophet"
+    },
+    {
+      "id": "E30",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Which Philistine city did the Ark of the Covenant end up in after Israel lost a battle?",
+      "options": [
+        "Ashdod",
+        "Ekron",
+        "Gath"
+      ],
+      "correctAnswer": "Ashdod"
+    },
+    {
+      "id": "E31",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who was Samuel's father?",
+      "options": [
+        "Boaz",
+        "Elkanah",
+        "Kish"
+      ],
+      "correctAnswer": "Elkanah"
+    },
+    {
+      "id": "E32",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Saul served as a judge over Israel before Samuel took on that role.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E33",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What were the names of Eli's two wicked sons?",
+      "options": [
+        "Mahlon and Chilion",
+        "Hophni and Phinehas",
+        "Nadab and Abihu"
+      ],
+      "correctAnswer": "Hophni and Phinehas"
+    },
+    {
+      "id": "E34",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "The Philistines captured the ------ of the Covenant in battle against Israel.",
+      "options": [
+        "Altar",
+        "Ark",
+        "Tabernacle"
+      ],
+      "correctAnswer": "Ark"
+    },
+    {
+      "id": "E35",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Samuel served as a judge over Israel before Saul became king.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E36",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What task was Saul originally sent out to do when he first met Samuel?",
+      "options": [
+        "Fight the Philistines",
+        "Collect taxes",
+        "Look for lost donkeys"
+      ],
+      "correctAnswer": "Look for lost donkeys"
+    },
+    {
+      "id": "E37",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "When Saul was chosen as king, he was found hiding among the ------.",
+      "options": [
+        "trees",
+        "baggage",
+        "sheep"
+      ],
+      "correctAnswer": "baggage"
+    },
+    {
+      "id": "E38",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Saul rescued the city of Jabesh Gilead from the Ammonites early in his reign.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E39",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What gift did Jonathan give David as a sign of their covenant?",
+      "options": [
+        "His chariot",
+        "His crown",
+        "His robe and armor"
+      ],
+      "correctAnswer": "His robe and armor"
+    },
+    {
+      "id": "E40",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "The women of Israel sang that David had killed thousands and Saul had killed tens of thousands.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E41",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What price did Saul demand for his daughter Michal's hand in marriage?",
+      "options": [
+        "100 sheep",
+        "100 shekels of silver",
+        "100 Philistine foreskins"
+      ],
+      "correctAnswer": "100 Philistine foreskins"
+    },
+    {
+      "id": "E42",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "Michal helped David escape Saul's men by lowering him through a ------.",
+      "options": [
+        "well",
+        "window",
+        "wall"
+      ],
+      "correctAnswer": "window"
+    },
+    {
+      "id": "E43",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David became king over Judah at Hebron before he ruled over all Israel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E44",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Which city did David capture from the Jebusites to make his capital?",
+      "options": [
+        "Hebron",
+        "Jerusalem",
+        "Jericho"
+      ],
+      "correctAnswer": "Jerusalem"
+    },
+    {
+      "id": "E45",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "God promised David through the prophet Nathan that his ------ would be established forever.",
+      "options": [
+        "army",
+        "dynasty",
+        "temple"
+      ],
+      "correctAnswer": "dynasty"
+    },
+    {
+      "id": "E46",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Absalom was known for his hair, which was so heavy he had to cut it every day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E47",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who was chosen to care for David in his old age?",
+      "options": [
+        "Bathsheba",
+        "Tamar",
+        "Abishag"
+      ],
+      "correctAnswer": "Abishag"
+    },
+    {
+      "id": "E48",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "Solomon rode King David's own ------ to Gihon Spring to be anointed king.",
+      "options": [
+        "mule",
+        "horse",
+        "camel"
+      ],
+      "correctAnswer": "mule"
+    },
+    {
+      "id": "E49",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Solomon wrote thousands of proverbs and songs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E50",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What precious wood, imported from Lebanon, was used to build Solomon's Temple?",
+      "options": [
+        "Olive",
+        "Acacia",
+        "Cedar"
+      ],
+      "correctAnswer": "Cedar"
+    },
+    {
+      "id": "E51",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "The two bronze pillars at the entrance of Solomon's Temple were named Jachin and ------.",
+      "options": [
+        "Boaz",
+        "Ephraim",
+        "Asher"
+      ],
+      "correctAnswer": "Boaz"
+    },
+    {
+      "id": "E52",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "The Queen of Sheba came to Jerusalem specifically to request military aid from Solomon.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E53",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What did Solomon import in great numbers for his cavalry and chariots?",
+      "options": [
+        "Horses",
+        "Oxen",
+        "Camels"
+      ],
+      "correctAnswer": "Horses"
+    },
+    {
+      "id": "E54",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "After Solomon's death, his son ------ became king of Israel.",
+      "options": [
+        "Abijah",
+        "Rehoboam",
+        "Jeroboam"
+      ],
+      "correctAnswer": "Rehoboam"
+    },
+    {
+      "id": "E55",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Saul threw his spear at David while he played the harp, trying to kill him.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E56",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Where did David flee for protection when he first ran from Saul?",
+      "options": [
+        "Naioth in Ramah",
+        "Gath",
+        "Nob"
+      ],
+      "correctAnswer": "Naioth in Ramah"
+    },
+    {
+      "id": "E57",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Elkanah, Samuel's father, had two wives: Hannah and Peninnah.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E58",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "David gathered a group of about ------ men who were in distress or debt at the cave of Adullam.",
+      "options": [
+        "one hundred",
+        "four hundred",
+        "one thousand"
+      ],
+      "correctAnswer": "four hundred"
+    },
+    {
+      "id": "E59",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David's parents were sent to the king of Ammon for safekeeping while David was a fugitive.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E60",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What relation was Jonathan to Michal?",
+      "options": [
+        "Brother",
+        "Husband",
+        "Cousin"
+      ],
+      "correctAnswer": "Brother"
+    },
+    {
+      "id": "E61",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Elkanah took his family to Shiloh every year to worship and sacrifice.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E62",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What was the name of Elkanah's other wife, who provoked Hannah for being childless?",
+      "options": [
+        "Naomi",
+        "Rachel",
+        "Peninnah"
+      ],
+      "correctAnswer": "Peninnah"
+    },
+    {
+      "id": "E63",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Hannah prayed loudly and wept openly in front of Eli, who praised her devotion.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E64",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "Hannah named her son ------, saying, 'I have asked for him from the LORD.'",
+      "options": [
+        "Eli",
+        "Samuel",
+        "Saul"
+      ],
+      "correctAnswer": "Samuel"
+    },
+    {
+      "id": "E65",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Eli's sons Hophni and Phinehas both died in the same battle in which the Ark was captured.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E66",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Eli was still a young man, under 50 years old, when he died.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E67",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Eli died from a fall after hearing that the Ark of the Covenant had been captured.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E68",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "How many major Philistine cities formed their ruling confederation?",
+      "options": [
+        "Five",
+        "Three",
+        "Seven"
+      ],
+      "correctAnswer": "Five"
+    },
+    {
+      "id": "E69",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Samuel anointed both Saul and David as king of Israel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E70",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Samuel had no advance knowledge from God about who would become king before the public lottery.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E71",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Saul was said to stand a head taller than any other Israelite.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E72",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What did Samuel use to anoint Saul as king?",
+      "options": [
+        "Water",
+        "A flask of oil",
+        "Wine"
+      ],
+      "correctAnswer": "A flask of oil"
+    },
+    {
+      "id": "E73",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "After being anointed, Saul joined a group of ------ and began to prophesy.",
+      "options": [
+        "soldiers",
+        "priests",
+        "prophets"
+      ],
+      "correctAnswer": "prophets"
+    },
+    {
+      "id": "E74",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Saul boasted that his tribe, Benjamin, was the largest and most powerful in Israel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E75",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What did the Ammonite king Nahash threaten to do to the people of Jabesh Gilead?",
+      "options": [
+        "Take all their cattle",
+        "Burn their city",
+        "Gouge out their right eyes"
+      ],
+      "correctAnswer": "Gouge out their right eyes"
+    },
+    {
+      "id": "E76",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Saul was plowing with oxen in the field when he heard about the threat to Jabesh Gilead.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E77",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "In his anger, Saul cut a pair of ------ into pieces and sent them throughout Israel as a call to arms.",
+      "options": [
+        "donkeys",
+        "sheep",
+        "oxen"
+      ],
+      "correctAnswer": "oxen"
+    },
+    {
+      "id": "E78",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "How many days did the elders of Jabesh Gilead ask for before surrendering?",
+      "options": [
+        "One month",
+        "Three days",
+        "Seven days"
+      ],
+      "correctAnswer": "Seven days"
+    },
+    {
+      "id": "E79",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David was described in Scripture as unusually tall and imposing, like Saul.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E80",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Why did Jesse send David to the battle lines against the Philistines?",
+      "options": [
+        "To fight in the army",
+        "To deliver a message to Saul",
+        "To bring food to his brothers"
+      ],
+      "correctAnswer": "To bring food to his brothers"
+    },
+    {
+      "id": "E81",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David's oldest brother, Eliab, was angry with him for coming to see the battle.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E82",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "Goliath's height was said to be about ------ cubits and a span (roughly nine feet).",
+      "options": [
+        "ten",
+        "three",
+        "six"
+      ],
+      "correctAnswer": "six"
+    },
+    {
+      "id": "E83",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What happened to the Philistine army after Goliath fell?",
+      "options": [
+        "They called for a truce",
+        "They fled in fear",
+        "They surrendered immediately"
+      ],
+      "correctAnswer": "They fled in fear"
+    },
+    {
+      "id": "E84",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David used Goliath's own sword to cut off the giant's head.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E85",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Why did Saul first bring David into his royal court?",
+      "options": [
+        "To marry his daughter",
+        "To play the harp for him",
+        "To lead his army"
+      ],
+      "correctAnswer": "To play the harp for him"
+    },
+    {
+      "id": "E86",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Saul refused to give David any position of authority in his army.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E87",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "Saul grew afraid because he realized the LORD had left him and was now with ------.",
+      "options": [
+        "David",
+        "Jonathan",
+        "Samuel"
+      ],
+      "correctAnswer": "David"
+    },
+    {
+      "id": "E88",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What instruments did the group of prophets Saul encountered carry?",
+      "options": [
+        "Trumpet and cymbals",
+        "Harp, tambourine, flute, and lyre",
+        "Drums only"
+      ],
+      "correctAnswer": "Harp, tambourine, flute, and lyre"
+    },
+    {
+      "id": "E89",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "'Is Saul also among the prophets?' became a popular saying after Saul unexpectedly prophesied.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E90",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Where did David and Jonathan meet secretly to renew their covenant of friendship?",
+      "options": [
+        "At the Temple",
+        "In the palace",
+        "In a field"
+      ],
+      "correctAnswer": "In a field"
+    },
+    {
+      "id": "E91",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Jonathan wept even more than David when the two friends said their tearful goodbye.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E92",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "Michal placed a household idol, called a ------, in David's bed to fool Saul's men.",
+      "options": [
+        "ephod",
+        "teraphim",
+        "ark"
+      ],
+      "correctAnswer": "teraphim"
+    },
+    {
+      "id": "E93",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "At Nob, which priest gave David bread and a weapon?",
+      "options": [
+        "Zadok",
+        "Abiathar",
+        "Ahimelech"
+      ],
+      "correctAnswer": "Ahimelech"
+    },
+    {
+      "id": "E94",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "The sword David received at Nob had belonged to Saul.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E95",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who was present at Nob and later reported David's visit to Saul?",
+      "options": [
+        "Doeg the Edomite",
+        "Cushi",
+        "Ziba"
+      ],
+      "correctAnswer": "Doeg the Edomite"
+    },
+    {
+      "id": "E96",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "By the time David became king, his band of followers had grown to about 600 men.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E97",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What town did King Achish give David to live in while he served the Philistines?",
+      "options": [
+        "Gath",
+        "Ekron",
+        "Ziklag"
+      ],
+      "correctAnswer": "Ziklag"
+    },
+    {
+      "id": "E98",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David remained married only to Michal throughout his years as a fugitive.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E99",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "After sparing Saul's life, David heard Saul admit that David was more ------ than he was.",
+      "options": [
+        "righteous",
+        "powerful",
+        "wise"
+      ],
+      "correctAnswer": "righteous"
+    },
+    {
+      "id": "E100",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What did David do immediately after learning of Saul's death, before going to Hebron?",
+      "options": [
+        "Attacked the Philistines",
+        "Went straight to Jerusalem",
+        "Inquired of the LORD"
+      ],
+      "correctAnswer": "Inquired of the LORD"
+    },
+    {
+      "id": "E101",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David's supporters and Ish-bosheth's supporters fought a long war, with David's side growing stronger.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E102",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Who commanded Ish-bosheth's army after Saul's death?",
+      "options": [
+        "Joab",
+        "Amasa",
+        "Abner"
+      ],
+      "correctAnswer": "Abner"
+    },
+    {
+      "id": "E103",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "David's soldiers captured Jerusalem from the Jebusites by entering through its ------.",
+      "options": [
+        "main gate",
+        "water shaft",
+        "sewer"
+      ],
+      "correctAnswer": "water shaft"
+    },
+    {
+      "id": "E104",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Joab became commander of David's army because he was David's oldest son.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E105",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What did David do with valuable items captured from defeated enemy kings?",
+      "options": [
+        "Melted them into weapons",
+        "Kept them for his own treasury",
+        "Dedicated them to the LORD"
+      ],
+      "correctAnswer": "Dedicated them to the LORD"
+    },
+    {
+      "id": "E106",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David organized the Levites into divisions for Temple service, even though he would not build the Temple himself.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E107",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Besides being a warrior and king, what was David especially known for composing?",
+      "options": [
+        "Historical records",
+        "Psalms (songs)",
+        "Proverbs"
+      ],
+      "correctAnswer": "Psalms (songs)"
+    },
+    {
+      "id": "E108",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "David instructed Solomon to show kindness to the sons of Barzillai, who had helped David during Absalom's revolt.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E109",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Mephibosheth was already a grown man with children of his own when his father Jonathan died.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E110",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What was the name of the town where Mephibosheth was living before he was brought to David?",
+      "options": [
+        "Gilgal",
+        "Lo Debar",
+        "Mahanaim"
+      ],
+      "correctAnswer": "Lo Debar"
+    },
+    {
+      "id": "E111",
+      "difficulty": "EASY",
+      "type": "FILL_BLANK",
+      "question": "David sent his general ------ to lead the army in the siege of the Ammonite capital, Rabbah.",
+      "options": [
+        "Joab",
+        "Abishai",
+        "Abner"
+      ],
+      "correctAnswer": "Joab"
+    },
+    {
+      "id": "E112",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "According to Nathan's prophecy of judgment, what would trouble David's household from then on?",
+      "options": [
+        "The sword would never depart from his house",
+        "He would be exiled",
+        "He would lose his kingdom immediately"
+      ],
+      "correctAnswer": "The sword would never depart from his house"
+    },
+    {
+      "id": "E113",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What was the name of David's nephew who advised Amnon on how to get close to Tamar?",
+      "options": [
+        "Jonadab",
+        "Ahithophel",
+        "Joab"
+      ],
+      "correctAnswer": "Jonadab"
+    },
+    {
+      "id": "E114",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "After being assaulted, Tamar quickly married a nobleman and moved away from Jerusalem.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "E115",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "After killing Amnon, Absalom fled to his grandfather, the king of which foreign city?",
+      "options": [
+        "Geshur",
+        "Moab",
+        "Gath"
+      ],
+      "correctAnswer": "Geshur"
+    },
+    {
+      "id": "E116",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What weapon did Joab use to strike the mortally wounded Absalom while he hung from a tree?",
+      "options": [
+        "A bow and arrow",
+        "A sword",
+        "Darts/javelins"
+      ],
+      "correctAnswer": "Darts/javelins"
+    },
+    {
+      "id": "E117",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Upon hearing of Absalom's death, David cried out, 'O Absalom, my son, my son!'",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "E118",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "What object did Zadok use to anoint Solomon king at Gihon Spring?",
+      "options": [
+        "A horn of oil",
+        "A jar of water",
+        "A wooden staff"
+      ],
+      "correctAnswer": "A horn of oil"
+    },
+    {
+      "id": "E119",
+      "difficulty": "EASY",
+      "type": "MCQ",
+      "question": "Naamah the Ammonite, one of Solomon's wives, was the mother of which future king?",
+      "options": [
+        "Adonijah",
+        "Absalom",
+        "Rehoboam"
+      ],
+      "correctAnswer": "Rehoboam"
+    },
+    {
+      "id": "E120",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE",
+      "question": "Solomon focused only on building the Temple and built no other cities or fortifications.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N1",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Surely goodness and ------ shall follow me all the days of my life.",
+      "options": [
+        "Hope",
+        "Mercy",
+        "Love"
+      ],
+      "correctAnswer": "Mercy"
+    },
+    {
+      "id": "N2",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which prophet confronted David after his sin with Bathsheba?",
+      "options": [
+        "Gad",
+        "Nathan",
+        "Samuel"
+      ],
+      "correctAnswer": "Nathan"
+    },
+    {
+      "id": "N3",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Saul consulted the Witch of Endor before his final battle.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N4",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which of David's sons led a rebellion against him?",
+      "options": [
+        "Absalom",
+        "Solomon",
+        "Amnon"
+      ],
+      "correctAnswer": "Absalom"
+    },
+    {
+      "id": "N5",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "David spared Saul's life in a ------ at En Gedi where Saul had gone to relieve himself.",
+      "options": [
+        "tent",
+        "field",
+        "cave"
+      ],
+      "correctAnswer": "cave"
+    },
+    {
+      "id": "N6",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Who was Solomon's mother?",
+      "options": [
+        "Abigail",
+        "Michal",
+        "Bathsheba"
+      ],
+      "correctAnswer": "Bathsheba"
+    },
+    {
+      "id": "N7",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Jonathan survived the Battle of Mount Gilboa, though his father Saul died there.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N8",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What did Solomon ask God for at Gibeon?",
+      "options": [
+        "Wisdom",
+        "Long life",
+        "Wealth"
+      ],
+      "correctAnswer": "Wisdom"
+    },
+    {
+      "id": "N9",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "David secretly cut off a corner of Saul's ------ in the cave at En Gedi.",
+      "options": [
+        "sandal",
+        "sword",
+        "robe"
+      ],
+      "correctAnswer": "robe"
+    },
+    {
+      "id": "N10",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Michal, Saul's daughter, was David's first wife.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N11",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which daughter of Saul was originally promised to David as a reward for defeating Goliath, but was given to another man instead?",
+      "options": [
+        "Tamar",
+        "Merab",
+        "Michal"
+      ],
+      "correctAnswer": "Merab"
+    },
+    {
+      "id": "N12",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Abigail became David's wife while her husband Nabal was still alive.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N13",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Who was the foolish, wealthy man whose widow, Abigail, later married David?",
+      "options": [
+        "Nabal",
+        "Doeg",
+        "Achish"
+      ],
+      "correctAnswer": "Nabal"
+    },
+    {
+      "id": "N14",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "David spared Saul's life a second time by taking his ------ and water jug while Saul's camp slept.",
+      "options": [
+        "shield",
+        "spear",
+        "sword"
+      ],
+      "correctAnswer": "spear"
+    },
+    {
+      "id": "N15",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Abner was killed by Joab in revenge for the death of Joab's brother Asahel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N16",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Who was Joab's brother, killed by Abner in battle?",
+      "options": [
+        "Amasa",
+        "Asahel",
+        "Abishai"
+      ],
+      "correctAnswer": "Asahel"
+    },
+    {
+      "id": "N17",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Solomon built the Temple in Jerusalem with the help of King ------ of Tyre.",
+      "options": [
+        "Rezon",
+        "Hiram",
+        "Hadad"
+      ],
+      "correctAnswer": "Hiram"
+    },
+    {
+      "id": "N18",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "The Queen of Sheba visited Solomon to test his wisdom.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N19",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What did God grant Solomon in addition to wisdom, even though he did not ask for it?",
+      "options": [
+        "Riches and honor",
+        "Long life",
+        "Victory in war"
+      ],
+      "correctAnswer": "Riches and honor"
+    },
+    {
+      "id": "N20",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Two women both claimed to be a newborn's mother. What did Solomon propose in order to reveal the true mother?",
+      "options": [
+        "Ask the priests to decide by casting lots",
+        "Let the women share custody of the child",
+        "Cut the child in two and give half to each"
+      ],
+      "correctAnswer": "Cut the child in two and give half to each"
+    },
+    {
+      "id": "N21",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Uriah the Hittite, Bathsheba's husband, died of natural causes before David married her.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N22",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which prophet told David the parable of the poor man's ewe lamb?",
+      "options": [
+        "Nathan",
+        "Samuel",
+        "Gad"
+      ],
+      "correctAnswer": "Nathan"
+    },
+    {
+      "id": "N23",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "After David and Bathsheba's first son died, they had another son named ------.",
+      "options": [
+        "Solomon",
+        "Amnon",
+        "Absalom"
+      ],
+      "correctAnswer": "Solomon"
+    },
+    {
+      "id": "N24",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Amnon, David's son, assaulted his half-sister Tamar.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N25",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Who killed Amnon in revenge for what he did to Tamar?",
+      "options": [
+        "Adonijah",
+        "Absalom",
+        "Solomon"
+      ],
+      "correctAnswer": "Absalom"
+    },
+    {
+      "id": "N26",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Absalom escaped after being caught hanging by his hair from a tree, and lived the rest of his life in exile.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N27",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which of David's advisors had counsel so respected it was 'as if one consulted the word of God'?",
+      "options": [
+        "Ahithophel",
+        "Zadok",
+        "Hushai"
+      ],
+      "correctAnswer": "Ahithophel"
+    },
+    {
+      "id": "N28",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Hushai the Archite pretended to join Absalom in order to counter the advice of ------.",
+      "options": [
+        "Ahimelech",
+        "Abiathar",
+        "Ahithophel"
+      ],
+      "correctAnswer": "Ahithophel"
+    },
+    {
+      "id": "N29",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Ahithophel was executed by David's men after his counsel was rejected in favor of Hushai's.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N30",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which of David's mighty men killed a lion in a pit on a snowy day?",
+      "options": [
+        "Eleazar",
+        "Benaiah",
+        "Shammah"
+      ],
+      "correctAnswer": "Benaiah"
+    },
+    {
+      "id": "N31",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "After a plague struck Israel following David's census, he bought a threshing floor from ------ to build an altar.",
+      "options": [
+        "Ittai",
+        "Araunah",
+        "Obed-Edom"
+      ],
+      "correctAnswer": "Araunah"
+    },
+    {
+      "id": "N32",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "The LORD struck down Uzzah for touching the Ark of the Covenant to steady it during transport.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N33",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Where was the Ark of the Covenant kept for three months after Uzzah's death, before being brought into Jerusalem?",
+      "options": [
+        "House of Obed-Edom",
+        "House of Abinadab",
+        "House of Eli"
+      ],
+      "correctAnswer": "House of Obed-Edom"
+    },
+    {
+      "id": "N34",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "David danced before the LORD with all his might as the Ark entered Jerusalem, which caused his wife ------ to despise him.",
+      "options": [
+        "Michal",
+        "Abigail",
+        "Bathsheba"
+      ],
+      "correctAnswer": "Michal"
+    },
+    {
+      "id": "N35",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Solomon had Adonijah executed after Adonijah requested Abishag the Shunammite as a wife.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N36",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which prophet anointed Solomon as king while David was still alive?",
+      "options": [
+        "Nathan",
+        "Gad",
+        "Ahijah"
+      ],
+      "correctAnswer": "Nathan"
+    },
+    {
+      "id": "N37",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "In his old age, Solomon's heart was turned away from the LORD because of his many foreign ------.",
+      "options": [
+        "wives",
+        "riches",
+        "allies"
+      ],
+      "correctAnswer": "wives"
+    },
+    {
+      "id": "N38",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Jonathan refused to attack the Philistine garrison without his father Saul's full army alongside him.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N39",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What sign did Jonathan tell his armor-bearer they would look for to know God had given the Philistines into their hands?",
+      "options": [
+        "The Philistines fleeing immediately",
+        "A lightning bolt",
+        "The Philistines saying 'Come up to us'"
+      ],
+      "correctAnswer": "The Philistines saying 'Come up to us'"
+    },
+    {
+      "id": "N40",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Saul made a rash oath forbidding his troops from eating until evening, which nearly cost the life of his son ------.",
+      "options": [
+        "Ish-bosheth",
+        "Malchishua",
+        "Jonathan"
+      ],
+      "correctAnswer": "Jonathan"
+    },
+    {
+      "id": "N41",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What did God promise David through the prophet Nathan, instead of allowing David to build Him a temple?",
+      "options": [
+        "An everlasting dynasty (house)",
+        "Victory over all enemies",
+        "A larger kingdom"
+      ],
+      "correctAnswer": "An everlasting dynasty (house)"
+    },
+    {
+      "id": "N42",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "By the end of Saul's reign, God no longer answered him by dreams, ------, or prophets.",
+      "options": [
+        "angels",
+        "sacrifices",
+        "Urim"
+      ],
+      "correctAnswer": "Urim"
+    },
+    {
+      "id": "N43",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "When David defeated Moab, how did he decide which captives would live and which would die?",
+      "options": [
+        "He asked Moab's king",
+        "He drew lots",
+        "He measured them with a line"
+      ],
+      "correctAnswer": "He measured them with a line"
+    },
+    {
+      "id": "N44",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Rizpah, one of Saul's concubines, guarded the bodies of her sons from birds and wild animals after they were executed to end a famine.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N45",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "A three-year famine in David's reign was traced to Saul's slaughter of the ------, and was ended by handing over seven of Saul's descendants for execution.",
+      "options": [
+        "Gibeonites",
+        "Philistines",
+        "Amalekites"
+      ],
+      "correctAnswer": "Gibeonites"
+    },
+    {
+      "id": "N46",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "David's three mighty men broke through Philistine lines to bring him water from the well of which town, only for David to pour it out as an offering to the LORD?",
+      "options": [
+        "Hebron",
+        "Bethlehem",
+        "Gath"
+      ],
+      "correctAnswer": "Bethlehem"
+    },
+    {
+      "id": "N47",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which king of Zobah did David defeat in battle?",
+      "options": [
+        "Nahash",
+        "Hadadezer",
+        "Hadad"
+      ],
+      "correctAnswer": "Hadadezer"
+    },
+    {
+      "id": "N48",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Joab's forces killed every male in Moab over a period of six months.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N49",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which of David's commanders sent a wise woman to Tekoa with a parable to persuade the king to bring Absalom back from exile?",
+      "options": [
+        "Abner",
+        "Ahithophel",
+        "Joab"
+      ],
+      "correctAnswer": "Joab"
+    },
+    {
+      "id": "N50",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "After returning to Jerusalem, Absalom lived there for two full years before David would agree to see him.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N51",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "To force Joab to arrange a meeting with the king, Absalom ordered his men to set fire to Joab's field of ------.",
+      "options": [
+        "wheat",
+        "barley",
+        "grapes"
+      ],
+      "correctAnswer": "barley"
+    },
+    {
+      "id": "N52",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "How did Absalom begin to win the loyalty of the people away from his father David?",
+      "options": [
+        "By standing at the city gate and offering to judge their disputes",
+        "By leading Israel's army to victory",
+        "By giving away his own wealth"
+      ],
+      "correctAnswer": "By standing at the city gate and offering to judge their disputes"
+    },
+    {
+      "id": "N53",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Ittai the Gittite abandoned David and returned to Absalom's side during the revolt.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N54",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Whom did David send back to Jerusalem with the Ark of the Covenant, rather than carrying it with him into exile?",
+      "options": [
+        "Zadok the priest",
+        "Ittai the Gittite",
+        "Hushai the Archite"
+      ],
+      "correctAnswer": "Zadok the priest"
+    },
+    {
+      "id": "N55",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "In a public act that fulfilled Nathan's earlier prophecy, Absalom slept with his father's ------ on the palace roof.",
+      "options": [
+        "concubines",
+        "servants",
+        "wives"
+      ],
+      "correctAnswer": "concubines"
+    },
+    {
+      "id": "N56",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Joab rebuked David for mourning Absalom's death more openly than he honored the soldiers who had risked their lives for him.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N57",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which two messengers raced to bring David news of the battle against Absalom's forces?",
+      "options": [
+        "Gad and Nathan",
+        "Ahimaaz and a Cushite",
+        "Ziba and Shimei"
+      ],
+      "correctAnswer": "Ahimaaz and a Cushite"
+    },
+    {
+      "id": "N58",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "The wise woman of ------ saved her city from Joab's siege by having Sheba's head thrown over the wall.",
+      "options": [
+        "Abel Beth Maacah",
+        "Endor",
+        "Tekoa"
+      ],
+      "correctAnswer": "Abel Beth Maacah"
+    },
+    {
+      "id": "N59",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Second Samuel records no final words or reflections from David near the end of his reign.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N60",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which two of David's officials supported Adonijah's attempt to seize the throne while David was still alive?",
+      "options": [
+        "Nathan and Bathsheba",
+        "Zadok and Benaiah",
+        "Joab and Abiathar"
+      ],
+      "correctAnswer": "Joab and Abiathar"
+    },
+    {
+      "id": "N61",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Bathsheba and the prophet ------ reminded David of his oath that Solomon would become king.",
+      "options": [
+        "Gad",
+        "Ahijah",
+        "Nathan"
+      ],
+      "correctAnswer": "Nathan"
+    },
+    {
+      "id": "N62",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Where was Solomon anointed king while David was still alive?",
+      "options": [
+        "Bethlehem",
+        "Gihon Spring",
+        "Mount of Olives"
+      ],
+      "correctAnswer": "Gihon Spring"
+    },
+    {
+      "id": "N63",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "After Solomon became king, Adonijah fled and grabbed the horns of the altar for safety.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N64",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Besides dealing with Shimei, which of his commanders did David instruct Solomon to hold accountable before his death?",
+      "options": [
+        "Joab",
+        "Abner",
+        "Amasa"
+      ],
+      "correctAnswer": "Joab"
+    },
+    {
+      "id": "N65",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Solomon placed Shimei under house arrest in Jerusalem and had him executed only after he broke the terms by leaving to retrieve ------.",
+      "options": [
+        "stolen goods",
+        "runaway servants",
+        "his wife"
+      ],
+      "correctAnswer": "runaway servants"
+    },
+    {
+      "id": "N66",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "How did Solomon organize the supply of provisions for the royal household?",
+      "options": [
+        "Twelve district officers each supplied for one month a year",
+        "Each tribe paid an annual tax in silver",
+        "Foreign kings sent tribute quarterly"
+      ],
+      "correctAnswer": "Twelve district officers each supplied for one month a year"
+    },
+    {
+      "id": "N67",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Solomon's daily provisions reportedly included around three measures (cors) of fine flour.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N68",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Who was the official Solomon placed in charge of the forced labor gathering materials for the Temple?",
+      "options": [
+        "Zabud",
+        "Ahishar",
+        "Adoniram"
+      ],
+      "correctAnswer": "Adoniram"
+    },
+    {
+      "id": "N69",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "It took Solomon seven years to build the Temple, but ------ years to build his own royal palace.",
+      "options": [
+        "thirteen",
+        "seven",
+        "twenty"
+      ],
+      "correctAnswer": "thirteen"
+    },
+    {
+      "id": "N70",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Inside the Temple's inner sanctuary, the Ark of the Covenant rested beneath the outstretched wings of two large golden ------.",
+      "options": [
+        "cherubim",
+        "seraphim",
+        "doves"
+      ],
+      "correctAnswer": "cherubim"
+    },
+    {
+      "id": "N71",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "At the Temple's dedication, a cloud representing the glory of the LORD filled the house so that the priests could not continue ministering.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N72",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "After the Temple was completed, what did God do that showed His continued relationship with Solomon?",
+      "options": [
+        "He sent an angel to guard the Temple",
+        "He appeared to Solomon a second time, warning him about obedience",
+        "He gave Solomon a new set of laws"
+      ],
+      "correctAnswer": "He appeared to Solomon a second time, warning him about obedience"
+    },
+    {
+      "id": "N73",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "With Hiram's help, Solomon's fleet sailed from Ezion Geber to a distant land called ------ to bring back gold.",
+      "options": [
+        "Sheba",
+        "Tarshish",
+        "Ophir"
+      ],
+      "correctAnswer": "Ophir"
+    },
+    {
+      "id": "N74",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "How did the Queen of Sheba test Solomon when she visited him?",
+      "options": [
+        "With hard questions and riddles",
+        "By requesting he build her a palace",
+        "By challenging him to a contest of strength"
+      ],
+      "correctAnswer": "With hard questions and riddles"
+    },
+    {
+      "id": "N75",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Solomon's annual income in gold was said to total 66 talents.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N76",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What material did Solomon use to build his great throne, which was flanked by carved lions?",
+      "options": [
+        "Ivory overlaid with gold",
+        "Cedar wood",
+        "Solid gold"
+      ],
+      "correctAnswer": "Ivory overlaid with gold"
+    },
+    {
+      "id": "N77",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "According to 1 Kings 11, Solomon had 700 wives and ------ concubines.",
+      "options": [
+        "one hundred",
+        "three hundred",
+        "five hundred"
+      ],
+      "correctAnswer": "three hundred"
+    },
+    {
+      "id": "N78",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Besides Hadad and Jeroboam, which adversary rose against Solomon and came to rule in Damascus?",
+      "options": [
+        "Nahash",
+        "Doeg",
+        "Rezon"
+      ],
+      "correctAnswer": "Rezon"
+    },
+    {
+      "id": "N79",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "The prophet Ahijah tore his new cloak into twelve pieces and gave ten of them to Jeroboam as a sign that he would rule over ten tribes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N80",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Solomon sought to kill Jeroboam after Ahijah's prophecy, so Jeroboam fled to ------ for safety until Solomon's death.",
+      "options": [
+        "Egypt",
+        "Edom",
+        "Moab"
+      ],
+      "correctAnswer": "Egypt"
+    },
+    {
+      "id": "N81",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What did the Philistines fear when they heard the Ark of the Covenant had arrived at the Israelite camp?",
+      "options": [
+        "An attack from Judah",
+        "The plagues God had sent on Egypt",
+        "A repeat of Samson's exploits"
+      ],
+      "correctAnswer": "The plagues God had sent on Egypt"
+    },
+    {
+      "id": "N82",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Israel still lost the battle badly even after bringing the Ark into their camp, and the Ark itself was captured.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N83",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "In the first battle against the Philistines at Aphek, before the Ark was ever brought into camp, Israel lost about ------ men.",
+      "options": [
+        "four hundred",
+        "four thousand",
+        "forty thousand"
+      ],
+      "correctAnswer": "four thousand"
+    },
+    {
+      "id": "N84",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "How did the Philistines test whether their troubles were really from the God of Israel?",
+      "options": [
+        "They consulted an oracle",
+        "They sacrificed a lamb",
+        "They watched whether two nursing cows would pull the Ark's cart away from their calves toward Israel"
+      ],
+      "correctAnswer": "They watched whether two nursing cows would pull the Ark's cart away from their calves toward Israel"
+    },
+    {
+      "id": "N85",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "The cows pulling the Ark's cart wandered aimlessly and never reached Israelite territory.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N86",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "The Ark rested for twenty years at the house of ------ in Kiriath Jearim.",
+      "options": [
+        "Obed-Edom",
+        "Eleazar",
+        "Abinadab"
+      ],
+      "correctAnswer": "Abinadab"
+    },
+    {
+      "id": "N87",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Whom did Abinadab consecrate to guard the Ark while it stayed at his house?",
+      "options": [
+        "His son Eleazar",
+        "His son Uzzah",
+        "A Levite priest named Zadok"
+      ],
+      "correctAnswer": "His son Eleazar"
+    },
+    {
+      "id": "N88",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Samuel called Israel to put away their foreign gods, the Baals and Ashtoreths, before leading them into battle against the Philistines.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N89",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What did Samuel set up after Israel's victory at Mizpah, as a memorial to God's help?",
+      "options": [
+        "A bronze pillar",
+        "An altar of twelve stones",
+        "The stone Ebenezer"
+      ],
+      "correctAnswer": "The stone Ebenezer"
+    },
+    {
+      "id": "N90",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "When Israel's elders demanded a king, Samuel warned that the king would take a ------ of their grain and flocks.",
+      "options": [
+        "tenth",
+        "third",
+        "half"
+      ],
+      "correctAnswer": "tenth"
+    },
+    {
+      "id": "N91",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Samuel warned that a king would take the people's sons for his chariots and horsemen, and their daughters to be cooks and bakers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N92",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "On his way home after being anointed, what sign did Samuel say Saul would see involving three men?",
+      "options": [
+        "Three men going to Bethel carrying goats, bread, and wine",
+        "Three prophets dancing in the street",
+        "Three soldiers guarding the city gate"
+      ],
+      "correctAnswer": "Three men going to Bethel carrying goats, bread, and wine"
+    },
+    {
+      "id": "N93",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Saul immediately told his uncle everything Samuel had said about him becoming king.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N94",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "How was Saul publicly identified as Israel's king before the people?",
+      "options": [
+        "By combat trial",
+        "By popular vote",
+        "By casting lots"
+      ],
+      "correctAnswer": "By casting lots"
+    },
+    {
+      "id": "N95",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "When Saul offered a sacrifice himself instead of waiting for Samuel at Gilgal, Samuel told him his kingdom would not ------.",
+      "options": [
+        "be blessed",
+        "continue",
+        "be at peace"
+      ],
+      "correctAnswer": "continue"
+    },
+    {
+      "id": "N96",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "After Saul's unlawful sacrifice at Gilgal, only about 600 men remained with him.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N97",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What did Jonathan's earlier attack on a Philistine garrison at Geba provoke?",
+      "options": [
+        "An immediate Philistine surrender",
+        "A massive Philistine army gathering for war",
+        "A peace treaty"
+      ],
+      "correctAnswer": "A massive Philistine army gathering for war"
+    },
+    {
+      "id": "N98",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Because the Philistines controlled ironworking, only Saul and Jonathan had a sword and spear among the Israelite army.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N99",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What did Saul's men do after a long day of fighting that angered him, prompting him to build his first altar?",
+      "options": [
+        "Refused to keep fighting",
+        "Ate meat with the blood still in it",
+        "Looted the enemy camp"
+      ],
+      "correctAnswer": "Ate meat with the blood still in it"
+    },
+    {
+      "id": "N100",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Saul calmly accepted Jonathan's defense of David without any anger.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N101",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What insult did Saul hurl at Jonathan for taking David's side?",
+      "options": [
+        "Son of a perverse, rebellious woman",
+        "An unworthy heir",
+        "A coward and a fool"
+      ],
+      "correctAnswer": "Son of a perverse, rebellious woman"
+    },
+    {
+      "id": "N102",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Years later, an exhausted David was nearly killed in battle by a giant named ------ until Abishai rescued him.",
+      "options": [
+        "Ishbi-benob",
+        "Goliath",
+        "Lahmi"
+      ],
+      "correctAnswer": "Ishbi-benob"
+    },
+    {
+      "id": "N103",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "After that close call, David's men made him promise never to go out to battle with them again, so that 'the lamp of Israel' would not be extinguished.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N104",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "According to 2 Samuel 21, who killed Lahmi, the brother of Goliath?",
+      "options": [
+        "David",
+        "Abishai",
+        "Elhanan"
+      ],
+      "correctAnswer": "Elhanan"
+    },
+    {
+      "id": "N105",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "One Philistine giant killed by David's nephew Jonathan had six fingers on each hand and six ------ on each foot.",
+      "options": [
+        "bones",
+        "joints",
+        "toes"
+      ],
+      "correctAnswer": "toes"
+    },
+    {
+      "id": "N106",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Uriah the Hittite, whom David had killed, was actually listed among David's own elite group of mighty warriors.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N107",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which of David's mighty men was said to have killed 800 men in a single encounter?",
+      "options": [
+        "Benaiah",
+        "Jashobeam (also called Adino)",
+        "Eleazar"
+      ],
+      "correctAnswer": "Jashobeam (also called Adino)"
+    },
+    {
+      "id": "N108",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "One of David's mighty men, Eleazar, fought so long that his hand grew tired and stuck to his ------.",
+      "options": [
+        "sword",
+        "spear",
+        "shield"
+      ],
+      "correctAnswer": "sword"
+    },
+    {
+      "id": "N109",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which mighty man of David single-handedly defended a field of lentils against the Philistines?",
+      "options": [
+        "Asahel",
+        "Shammah",
+        "Abishai"
+      ],
+      "correctAnswer": "Shammah"
+    },
+    {
+      "id": "N110",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "A dispute over Saul's concubine Rizpah led Abner to break with Ish-bosheth and negotiate with David.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N111",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What condition did David set before he would negotiate peace with Abner?",
+      "options": [
+        "The return of his wife Michal",
+        "Ish-bosheth's public apology",
+        "Abner's surrender of his weapons"
+      ],
+      "correctAnswer": "The return of his wife Michal"
+    },
+    {
+      "id": "N112",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Michal's husband ------ wept as he followed her partway back to David before being ordered to turn back.",
+      "options": [
+        "Palti",
+        "Achish",
+        "Doeg"
+      ],
+      "correctAnswer": "Palti"
+    },
+    {
+      "id": "N113",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "A contest between twelve young men from Abner's side and twelve from Joab's side at the pool of Gibeon escalated into a full battle.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N114",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Before killing Asahel, what did Abner urge him to do?",
+      "options": [
+        "Turn aside and stop chasing him",
+        "Surrender his weapon",
+        "Return to Ish-bosheth"
+      ],
+      "correctAnswer": "Turn aside and stop chasing him"
+    },
+    {
+      "id": "N115",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "David publicly mourned Abner's death, asking, 'Should Abner die as a ------ dies?'",
+      "options": [
+        "traitor",
+        "fool",
+        "coward"
+      ],
+      "correctAnswer": "fool"
+    },
+    {
+      "id": "N116",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "David cursed Joab's household for murdering Abner without his knowledge or approval.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N117",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What phrase did the elders of Israel use when they anointed David king over all Israel?",
+      "options": [
+        "You are the chosen of the LORD",
+        "You shall shepherd my people Israel",
+        "Long live the king"
+      ],
+      "correctAnswer": "You shall shepherd my people Israel"
+    },
+    {
+      "id": "N118",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "In exchange for cedar wood and skilled workers, Solomon supplied King Hiram of Tyre with wheat and ------ every year.",
+      "options": [
+        "wine",
+        "gold",
+        "oil"
+      ],
+      "correctAnswer": "oil"
+    },
+    {
+      "id": "N119",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Hiram was delighted with the towns Solomon gave him in Galilee and praised their fertility.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N120",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What were the approximate dimensions of Solomon's Temple, in cubits?",
+      "options": [
+        "40 long, 10 wide, 15 high",
+        "60 long, 20 wide, 30 high",
+        "100 long, 50 wide, 60 high"
+      ],
+      "correctAnswer": "60 long, 20 wide, 30 high"
+    },
+    {
+      "id": "N121",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "The huge bronze basin used for priests' washing at the Temple, called the 'Sea,' rested on statues of twelve ------.",
+      "options": [
+        "lions",
+        "cherubim",
+        "oxen"
+      ],
+      "correctAnswer": "oxen"
+    },
+    {
+      "id": "N122",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Besides King Hiram of Tyre, who was the other craftsman named Hiram (or Huram-abi) who cast the Temple's bronze furnishings?",
+      "options": [
+        "Solomon's own son",
+        "A skilled bronze worker with an Israelite mother and Tyrian father",
+        "A Levite priest"
+      ],
+      "correctAnswer": "A skilled bronze worker with an Israelite mother and Tyrian father"
+    },
+    {
+      "id": "N123",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "In his dedication prayer, Solomon specifically asked God to hear the prayers of foreigners who came to the Temple.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N124",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "After the Temple's dedication, the people celebrated for a total of ------ days, combining the dedication feast and the Feast of Tabernacles.",
+      "options": [
+        "fourteen",
+        "thirty",
+        "seven"
+      ],
+      "correctAnswer": "fourteen"
+    },
+    {
+      "id": "N125",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "How did Solomon come to control the city of Gezer?",
+      "options": [
+        "It was inherited from David",
+        "Pharaoh captured and burned it, then gave it to Solomon's wife as a dowry",
+        "Solomon conquered it in battle"
+      ],
+      "correctAnswer": "Pharaoh captured and burned it, then gave it to Solomon's wife as a dowry"
+    },
+    {
+      "id": "N126",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Solomon used forced labor only from the remaining Canaanite peoples, not from native Israelites, whom he made soldiers and officials instead.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N127",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What subjects did Solomon's wisdom famously cover, beyond ruling and justice?",
+      "options": [
+        "Astronomy and mathematics",
+        "Trees, animals, birds, reptiles, and fish",
+        "Warfare and strategy"
+      ],
+      "correctAnswer": "Trees, animals, birds, reptiles, and fish"
+    },
+    {
+      "id": "N128",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Kings from many nations, not just the Queen of Sheba, sent envoys to hear Solomon's wisdom.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N129",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "In his old age, Solomon built a high place for ------, the detestable god of Moab.",
+      "options": [
+        "Marduk",
+        "Baal",
+        "Chemosh"
+      ],
+      "correctAnswer": "Chemosh"
+    },
+    {
+      "id": "N130",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Which Ammonite god did Solomon also build a shrine for, to please his foreign wives?",
+      "options": [
+        "Ashtoreth",
+        "Molech",
+        "Dagon"
+      ],
+      "correctAnswer": "Molech"
+    },
+    {
+      "id": "N131",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "God told Solomon the kingdom would be torn away during his own lifetime as punishment.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N132",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "For David's sake, God promised to leave Solomon's son ------ tribe(s) to rule, rather than taking away the whole kingdom.",
+      "options": [
+        "two",
+        "three",
+        "one"
+      ],
+      "correctAnswer": "one"
+    },
+    {
+      "id": "N133",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Who was the wealthy elderly man from Gilead who supported David with provisions during Absalom's revolt?",
+      "options": [
+        "Machir",
+        "Barzillai",
+        "Shobi"
+      ],
+      "correctAnswer": "Barzillai"
+    },
+    {
+      "id": "N134",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Barzillai declined David's invitation to live in Jerusalem because he felt he was too old to enjoy it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N135",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Instead of moving to Jerusalem himself, Barzillai sent his son ------ to go with David.",
+      "options": [
+        "Ziba",
+        "Ittai",
+        "Chimham"
+      ],
+      "correctAnswer": "Chimham"
+    },
+    {
+      "id": "N136",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What physical signs showed that Mephibosheth had genuinely mourned for David during his exile?",
+      "options": [
+        "He fasted for forty days",
+        "Unwashed feet, an untrimmed beard, and unwashed clothes",
+        "He wore sackcloth publicly"
+      ],
+      "correctAnswer": "Unwashed feet, an untrimmed beard, and unwashed clothes"
+    },
+    {
+      "id": "N137",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "When David tried to divide Saul's former land between Ziba and Mephibosheth, Mephibosheth said Ziba could have it all since he was just glad the king had returned safely.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N138",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What underlying tension between Israel and Judah, over who should escort the king home, helped set the stage for Sheba's rebellion?",
+      "options": [
+        "A dispute over who loved David more and had the greater claim on him",
+        "A border dispute",
+        "A disagreement over taxes"
+      ],
+      "correctAnswer": "A dispute over who loved David more and had the greater claim on him"
+    },
+    {
+      "id": "N139",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Ahithophel was known as 'the Gilonite,' after his hometown of ------.",
+      "options": [
+        "Anathoth",
+        "Giloh",
+        "Tekoa"
+      ],
+      "correctAnswer": "Giloh"
+    },
+    {
+      "id": "N140",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "The seven descendants of Saul handed over to the Gibeonites were executed at the beginning of the barley harvest.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N141",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What was the 'great high place' where Solomon went to sacrifice and where God appeared to him in a dream?",
+      "options": [
+        "Gibeon",
+        "Bethel",
+        "Shiloh"
+      ],
+      "correctAnswer": "Gibeon"
+    },
+    {
+      "id": "N142",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "David also defeated the Arameans of ------ and placed garrisons in their territory.",
+      "options": [
+        "Ammon",
+        "Damascus",
+        "Moab"
+      ],
+      "correctAnswer": "Damascus"
+    },
+    {
+      "id": "N143",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "According to 2 Samuel, David's own sons served as priests in his royal court.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N144",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Who served as David's recorder (a chief administrative official) according to his list of officials?",
+      "options": [
+        "Jehoshaphat",
+        "Zadok",
+        "Adoniram"
+      ],
+      "correctAnswer": "Jehoshaphat"
+    },
+    {
+      "id": "N145",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "According to 1 Chronicles, which of David's commanders won a great victory over Edom in the Valley of Salt?",
+      "options": [
+        "Abishai",
+        "Joab",
+        "Benaiah"
+      ],
+      "correctAnswer": "Abishai"
+    },
+    {
+      "id": "N146",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What happened to the Ark of the Covenant before it finally rested at Kiriath Jearim?",
+      "options": [
+        "It was moved through several Philistine cities, causing affliction wherever it went",
+        "It was destroyed by fire",
+        "It was hidden in a cave for safety"
+      ],
+      "correctAnswer": "It was moved through several Philistine cities, causing affliction wherever it went"
+    },
+    {
+      "id": "N147",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Samuel's farewell speech to Israel recalled how God had used leaders like Gideon (Jerubbaal) and Barak to deliver Israel in the past.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N148",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What unusual weather event did Samuel call down as a sign of God's displeasure over Israel's request for a king?",
+      "options": [
+        "A severe drought",
+        "A three-day darkness",
+        "Thunder and rain during the wheat harvest"
+      ],
+      "correctAnswer": "Thunder and rain during the wheat harvest"
+    },
+    {
+      "id": "N149",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "After witnessing Samuel's sign, the frightened people asked him to ------ for them so they would not die.",
+      "options": [
+        "sacrifice",
+        "fast",
+        "pray"
+      ],
+      "correctAnswer": "pray"
+    },
+    {
+      "id": "N150",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Samuel warned Israel that if they and their king persisted in evil, both they and the king would be swept away.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N151",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Where did the men of Judah first anoint David as king, before he ruled over all Israel?",
+      "options": [
+        "Bethlehem",
+        "Hebron",
+        "Jerusalem"
+      ],
+      "correctAnswer": "Hebron"
+    },
+    {
+      "id": "N152",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "David sent a message commending the loyalty of the men of ------ for burying Saul's body.",
+      "options": [
+        "Jabesh Gilead",
+        "Ziklag",
+        "Gath"
+      ],
+      "correctAnswer": "Jabesh Gilead"
+    },
+    {
+      "id": "N153",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "Ish-bosheth ruled from Jerusalem, which David had not yet captured.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N154",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What eventually convinced Abner to defect from Ish-bosheth and support David instead?",
+      "options": [
+        "A dispute with Ish-bosheth over Rizpah, Saul's concubine",
+        "A direct offer of wealth from David",
+        "A prophecy from Samuel"
+      ],
+      "correctAnswer": "A dispute with Ish-bosheth over Rizpah, Saul's concubine"
+    },
+    {
+      "id": "N155",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "David had already been privately anointed by Samuel, then publicly by the men of Judah, and finally by all the elders of Israel — three separate anointings altogether.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "N156",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "What was the name of Solomon's chief scribe listed among his officials?",
+      "options": [
+        "Adoniram",
+        "Benaiah",
+        "Elihoreph (with Ahijah)"
+      ],
+      "correctAnswer": "Elihoreph (with Ahijah)"
+    },
+    {
+      "id": "N157",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Solomon appointed ------ to oversee his entire royal household.",
+      "options": [
+        "Ahishar",
+        "Zabud",
+        "Azariah"
+      ],
+      "correctAnswer": "Ahishar"
+    },
+    {
+      "id": "N158",
+      "difficulty": "NORMAL",
+      "type": "TRUE_FALSE",
+      "question": "None of Solomon's officials held any priestly titles.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "N159",
+      "difficulty": "NORMAL",
+      "type": "MCQ",
+      "question": "Where did David's officials list say the 'Cherethites and Pelethites' were stationed, serving as his personal guard?",
+      "options": [
+        "In the northern border towns",
+        "In the Temple courts",
+        "Directly under Benaiah's command"
+      ],
+      "correctAnswer": "Directly under Benaiah's command"
+    },
+    {
+      "id": "N160",
+      "difficulty": "NORMAL",
+      "type": "FILL_BLANK",
+      "question": "Samuel's memorial stone, the Ebenezer, marked the spot where Israel finally recovered towns previously lost to the ------.",
+      "options": [
+        "Amalekites",
+        "Philistines",
+        "Ammonites"
+      ],
+      "correctAnswer": "Philistines"
+    },
+    {
+      "id": "H1",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Adonijah usurped the throne of his father David, and David fled into exile.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H2",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Which high priest at Nob gave David the consecrated bread and Goliath's sword?",
+      "options": [
+        "Ahimelech",
+        "Zadok",
+        "Abiathar"
+      ],
+      "correctAnswer": "Ahimelech"
+    },
+    {
+      "id": "H3",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "Saul had ------ priests of Nob put to death for helping David.",
+      "options": [
+        "one hundred",
+        "eighty-five",
+        "forty"
+      ],
+      "correctAnswer": "eighty-five"
+    },
+    {
+      "id": "H4",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "David feigned madness before King Achish of Gath to escape danger.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H5",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Which medium did Saul consult shortly before his death?",
+      "options": [
+        "Witch of Ekron",
+        "Witch of Gath",
+        "Witch of Endor"
+      ],
+      "correctAnswer": "Witch of Endor"
+    },
+    {
+      "id": "H6",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "Jonathan warned David of Saul's murderous intent using ------ as a secret signal in the field.",
+      "options": [
+        "a lamp",
+        "stones",
+        "arrows"
+      ],
+      "correctAnswer": "arrows"
+    },
+    {
+      "id": "H7",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Doeg the Edomite was the one who informed Saul that the priests of Nob had helped David.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H8",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Who was the commander of Saul's army and his cousin?",
+      "options": [
+        "Abner",
+        "Joab",
+        "Amasa"
+      ],
+      "correctAnswer": "Abner"
+    },
+    {
+      "id": "H9",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "After Saul and Jonathan's deaths, David composed a lament known as the 'Song of the ------.'",
+      "options": [
+        "Shield",
+        "Bow",
+        "Sword"
+      ],
+      "correctAnswer": "Bow"
+    },
+    {
+      "id": "H10",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Which of David's sons ultimately succeeded him as king?",
+      "options": [
+        "Solomon",
+        "Absalom",
+        "Adonijah"
+      ],
+      "correctAnswer": "Solomon"
+    },
+    {
+      "id": "H11",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Ish-bosheth, Saul's son, briefly reigned over Israel while David reigned in Hebron over Judah alone.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H12",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Who assassinated Ish-bosheth and brought his head to David?",
+      "options": [
+        "Doeg the Edomite",
+        "Rechab and Baanah",
+        "Joab and Abishai"
+      ],
+      "correctAnswer": "Rechab and Baanah"
+    },
+    {
+      "id": "H13",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "David lamented the deaths of Saul and Jonathan, crying, 'How the mighty have ------!'",
+      "options": [
+        "fallen",
+        "perished",
+        "vanished"
+      ],
+      "correctAnswer": "fallen"
+    },
+    {
+      "id": "H14",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Mephibosheth's crippled feet were a birth defect, unrelated to any accident.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H15",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Who was Mephibosheth's servant, who later slandered him to David during Absalom's rebellion?",
+      "options": [
+        "Doeg",
+        "Cushi",
+        "Ziba"
+      ],
+      "correctAnswer": "Ziba"
+    },
+    {
+      "id": "H16",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "------, a relative of Saul's house, cursed David and threw stones at him as he fled Jerusalem during Absalom's revolt.",
+      "options": [
+        "Sheba",
+        "Shimei",
+        "Ziba"
+      ],
+      "correctAnswer": "Shimei"
+    },
+    {
+      "id": "H17",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Sheba son of Bichri led a fresh rebellion against David after Absalom's revolt had already been crushed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H18",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Who was Joab's rival and cousin, whom Absalom appointed commander of his rebel army?",
+      "options": [
+        "Abishai",
+        "Abner",
+        "Amasa"
+      ],
+      "correctAnswer": "Amasa"
+    },
+    {
+      "id": "H19",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Joab challenged Amasa to open combat and killed him in a fair duel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H20",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Which of David's wives had previously been given by Saul to a man named Palti (Paltiel)?",
+      "options": [
+        "Michal",
+        "Ahinoam",
+        "Abigail"
+      ],
+      "correctAnswer": "Michal"
+    },
+    {
+      "id": "H21",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "Bathsheba was likely the granddaughter of ------, David's trusted counselor who later betrayed him during Absalom's revolt.",
+      "options": [
+        "Zadok",
+        "Ahithophel",
+        "Nathan"
+      ],
+      "correctAnswer": "Ahithophel"
+    },
+    {
+      "id": "H22",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Solomon married the daughter of Pharaoh, king of Egypt.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H23",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Which foreign adversary, a former Edomite prince, did God raise up against Solomon?",
+      "options": [
+        "Rezon",
+        "Jeroboam",
+        "Hadad"
+      ],
+      "correctAnswer": "Hadad"
+    },
+    {
+      "id": "H24",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "------, an official of Solomon, was told by the prophet Ahijah that he would rule over ten tribes of Israel.",
+      "options": [
+        "Hadad",
+        "Rehoboam",
+        "Jeroboam"
+      ],
+      "correctAnswer": "Jeroboam"
+    },
+    {
+      "id": "H25",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Abiathar the priest was executed by Solomon for supporting Adonijah's attempt to become king.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H26",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Who executed Joab at Solomon's order, killing him at the altar?",
+      "options": [
+        "Benaiah",
+        "Nathan",
+        "Zadok"
+      ],
+      "correctAnswer": "Benaiah"
+    },
+    {
+      "id": "H27",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "Samuel's sons, ------ and Abijah, were corrupt judges, which led Israel's elders to demand a king.",
+      "options": [
+        "Eli",
+        "Joel",
+        "Saul"
+      ],
+      "correctAnswer": "Joel"
+    },
+    {
+      "id": "H28",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "The Philistines captured the Ark of the Covenant and placed it in the temple of their god Dagon, whose statue then fell before it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H29",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Which priest survived Saul's massacre of the priests at Nob and fled to join David, later serving as his priest?",
+      "options": [
+        "Zadok",
+        "Abiathar",
+        "Ahimelech"
+      ],
+      "correctAnswer": "Abiathar"
+    },
+    {
+      "id": "H30",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "Saul disobeyed Samuel by sparing King Agag and the best of the Amalekites' ------, which cost him God's favor as king.",
+      "options": [
+        "chariots",
+        "livestock",
+        "gold"
+      ],
+      "correctAnswer": "livestock"
+    },
+    {
+      "id": "H31",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Before facing Goliath, David refused to wear Saul's armor because he was unaccustomed to it, choosing instead five smooth stones from a stream.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H32",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What did David do with Goliath's head after the battle?",
+      "options": [
+        "Buried it on the battlefield",
+        "Sent it to Saul's palace",
+        "Brought it to Jerusalem"
+      ],
+      "correctAnswer": "Brought it to Jerusalem"
+    },
+    {
+      "id": "H33",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "While hiding in the wilderness, which Judean town did David rescue from a Philistine raid after consulting the ephod?",
+      "options": [
+        "Keilah",
+        "Ziklag",
+        "Gath"
+      ],
+      "correctAnswer": "Keilah"
+    },
+    {
+      "id": "H34",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "The men of Ziph tried to protect David from Saul by refusing to reveal his location.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H35",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What was the name given to the place where Saul broke off his pursuit of David due to a sudden Philistine attack?",
+      "options": [
+        "Rock of Escape (Sela Hammahlekoth)",
+        "Mount Gilboa",
+        "Valley of Elah"
+      ],
+      "correctAnswer": "Rock of Escape (Sela Hammahlekoth)"
+    },
+    {
+      "id": "H36",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "While David served under King Achish, the Philistine lords distrusted him and refused to let him fight alongside them at the battle of ------.",
+      "options": [
+        "Michmash",
+        "Aphek",
+        "Gilboa"
+      ],
+      "correctAnswer": "Aphek"
+    },
+    {
+      "id": "H37",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "The Philistines, not the Amalekites, raided and burned Ziklag while David and his men were away.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H38",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Who helped David track down the raiders who had attacked Ziklag?",
+      "options": [
+        "An abandoned Egyptian slave",
+        "The prophet Gad",
+        "A local shepherd boy"
+      ],
+      "correctAnswer": "An abandoned Egyptian slave"
+    },
+    {
+      "id": "H39",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "After recovering all that was taken from Ziklag, David established a statute that plunder would be shared equally between those who fought and those who stayed behind to guard the ------.",
+      "options": [
+        "city",
+        "wives",
+        "supplies"
+      ],
+      "correctAnswer": "supplies"
+    },
+    {
+      "id": "H40",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Saul's armor-bearer refused to kill him at his request during the battle of Mount Gilboa, so Saul fell on his own sword.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H41",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "After Saul's death, where did the Philistines display his body as a trophy?",
+      "options": [
+        "The gates of Gath",
+        "The wall of Beth Shan",
+        "The temple of Dagon"
+      ],
+      "correctAnswer": "The wall of Beth Shan"
+    },
+    {
+      "id": "H42",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "The men of ------ risked their lives to retrieve Saul's body from the Philistines and give it a proper burial.",
+      "options": [
+        "Hebron",
+        "Jabesh Gilead",
+        "Ziklag"
+      ],
+      "correctAnswer": "Jabesh Gilead"
+    },
+    {
+      "id": "H43",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "An Amalekite falsely claimed to David that he had personally killed Saul, hoping for a reward, but David had him executed instead.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H44",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "David's lament for Saul and Jonathan warned not to tell the news in which enemy city?",
+      "options": [
+        "Ashdod",
+        "Ekron",
+        "Gath"
+      ],
+      "correctAnswer": "Gath"
+    },
+    {
+      "id": "H45",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "David was forty years old when he began to reign, and he reigned a total of thirty years.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H46",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "David reigned seven and a half years over Judah alone in ------ before ruling over all Israel from Jerusalem.",
+      "options": [
+        "Ziklag",
+        "Gilgal",
+        "Hebron"
+      ],
+      "correctAnswer": "Hebron"
+    },
+    {
+      "id": "H47",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Which foreign king sent cedar wood and craftsmen to help build David's royal palace in Jerusalem?",
+      "options": [
+        "Toi of Hamath",
+        "Achish of Gath",
+        "Hiram of Tyre"
+      ],
+      "correctAnswer": "Hiram of Tyre"
+    },
+    {
+      "id": "H48",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "After defeating the Philistines at Baal Perazim, David's men burned the idols the Philistines had abandoned on the battlefield.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H49",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "As a sign of his kindness for Jonathan's sake, David gave Mephibosheth a permanent place to eat at where?",
+      "options": [
+        "The temple courts",
+        "The king's own table",
+        "Ziba's house"
+      ],
+      "correctAnswer": "The king's own table"
+    },
+    {
+      "id": "H50",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "David first saw Bathsheba bathing, seen from the roof of his ------.",
+      "options": [
+        "palace",
+        "tent",
+        "watchtower"
+      ],
+      "correctAnswer": "palace"
+    },
+    {
+      "id": "H51",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Uriah eagerly returned home to his wife Bathsheba when David gave him leave from the battlefield.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H52",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "How did David ultimately arrange for Uriah's death?",
+      "options": [
+        "By sending a letter, carried by Uriah himself, ordering him placed where the fighting was fiercest",
+        "By having him poisoned at a banquet",
+        "By sending assassins to his home"
+      ],
+      "correctAnswer": "By sending a letter, carried by Uriah himself, ordering him placed where the fighting was fiercest"
+    },
+    {
+      "id": "H53",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "After the child conceived through his affair with Bathsheba died, David immediately resumed fasting and mourning for many more days.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H54",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "Amnon pretended to be ------ in order to lure his half-sister Tamar into his room.",
+      "options": [
+        "injured",
+        "drunk",
+        "sick"
+      ],
+      "correctAnswer": "sick"
+    },
+    {
+      "id": "H55",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What did Tamar do immediately after Amnon assaulted her, as a sign of her grief and disgrace?",
+      "options": [
+        "Cut off her hair",
+        "Fled to her mother's house in Geshur",
+        "Tore her ornate robe and put ashes on her head"
+      ],
+      "correctAnswer": "Tore her ornate robe and put ashes on her head"
+    },
+    {
+      "id": "H56",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Absalom had Amnon murdered at a sheep-shearing feast, two full years after the assault on Tamar.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H57",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Before David's census brought a plague on Israel, what three options did the prophet Gad give him as punishment?",
+      "options": [
+        "War, drought, or pestilence",
+        "Famine, fleeing from enemies, or a plague",
+        "Exile, imprisonment, or death"
+      ],
+      "correctAnswer": "Famine, fleeing from enemies, or a plague"
+    },
+    {
+      "id": "H58",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "David's officials list included Joab over the army, and ------ over the Cherethites and Pelethites, his personal bodyguard.",
+      "options": [
+        "Zadok",
+        "Abishai",
+        "Benaiah"
+      ],
+      "correctAnswer": "Benaiah"
+    },
+    {
+      "id": "H59",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "When the Ark was first captured by the Philistines, Eli's daughter-in-law named her newborn son Ichabod, meaning 'the glory has departed.'",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H60",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What happened to Dagon's idol the second time it was found fallen before the Ark in his temple?",
+      "options": [
+        "It shattered completely into dust",
+        "It caught fire",
+        "Its head and hands had broken off"
+      ],
+      "correctAnswer": "Its head and hands had broken off"
+    },
+    {
+      "id": "H61",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Hannah's prayer of thanksgiving after dedicating Samuel includes themes later echoed in Mary's Magnificat in the New Testament.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H62",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Hannah stopped visiting Samuel altogether once she dedicated him to the LORD's service.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H63",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What did the unnamed 'man of God' predict as a sign that his prophecy against Eli's house was true?",
+      "options": [
+        "Eli himself would go blind",
+        "Eli's house would be destroyed by fire",
+        "Both of Eli's sons would die on the same day"
+      ],
+      "correctAnswer": "Both of Eli's sons would die on the same day"
+    },
+    {
+      "id": "H64",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Samuel is regarded as the last of Israel's judges as well as a prophet.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H65",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "When Samuel first saw Saul, God told him, 'Here is the man I spoke to you about; he shall ------ my people.'",
+      "options": [
+        "restrain",
+        "judge",
+        "save"
+      ],
+      "correctAnswer": "restrain"
+    },
+    {
+      "id": "H66",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "As a sign confirming his anointing, God gave Saul 'another heart' that same day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H67",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "About how many troops did Saul muster from Israel and Judah combined to relieve Jabesh Gilead?",
+      "options": [
+        "Around 330,000",
+        "About 10,000",
+        "Roughly 1,000"
+      ],
+      "correctAnswer": "Around 330,000"
+    },
+    {
+      "id": "H68",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Saul ordered the immediate execution of everyone who had doubted his kingship.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H69",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Where was Saul's kingship formally 'renewed' with sacrifices after the victory over the Ammonites?",
+      "options": [
+        "Shiloh",
+        "Mizpah",
+        "Gilgal"
+      ],
+      "correctAnswer": "Gilgal"
+    },
+    {
+      "id": "H70",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "Samuel rebuked Saul at Gilgal specifically for not waiting the ------ days Samuel had appointed before offering the sacrifice himself.",
+      "options": [
+        "seven",
+        "three",
+        "forty"
+      ],
+      "correctAnswer": "seven"
+    },
+    {
+      "id": "H71",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Who was the priest, described as a great-grandson of Eli, who carried the ephod for Saul during the battle at Michmash?",
+      "options": [
+        "Ahimelech",
+        "Ahijah",
+        "Zadok"
+      ],
+      "correctAnswer": "Ahijah"
+    },
+    {
+      "id": "H72",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "David faced Goliath after the giant had taunted Israel's army for ------ days.",
+      "options": [
+        "twenty",
+        "forty",
+        "seven"
+      ],
+      "correctAnswer": "forty"
+    },
+    {
+      "id": "H73",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Goliath had his own shield-bearer who walked ahead of him into battle.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H74",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Besides riches, what did Saul promise to whoever killed Goliath?",
+      "options": [
+        "A share of the royal treasury only",
+        "Command of the army",
+        "His daughter's hand in marriage and tax exemption for his family"
+      ],
+      "correctAnswer": "His daughter's hand in marriage and tax exemption for his family"
+    },
+    {
+      "id": "H75",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Saul continued to trust David completely even after the victory song comparing their kills.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H76",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Why did Saul repeatedly send David on dangerous military missions?",
+      "options": [
+        "Hoping the Philistines would kill him",
+        "To reward his bravery",
+        "Because no one else was available"
+      ],
+      "correctAnswer": "Hoping the Philistines would kill him"
+    },
+    {
+      "id": "H77",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Saul instructed his servants to speak to David 'secretly' to gauge his willingness to become the king's son-in-law.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H78",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "David's humble response to the offer was, 'Who am I, and what is my father's family in Israel, that I should be ------ to the king?'",
+      "options": [
+        "son-in-law",
+        "commander",
+        "advisor"
+      ],
+      "correctAnswer": "son-in-law"
+    },
+    {
+      "id": "H79",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Where was David staying when Saul sent three separate groups of messengers, all of whom ended up prophesying instead of arresting him?",
+      "options": [
+        "At Nob with Ahimelech",
+        "With Samuel at Naioth in Ramah",
+        "In the cave of Adullam"
+      ],
+      "correctAnswer": "With Samuel at Naioth in Ramah"
+    },
+    {
+      "id": "H80",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Doeg the Edomite is specifically described in Scripture as the chief of Saul's herdsmen.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H81",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Why did Saul's own guards refuse to kill the priests of Nob when ordered to?",
+      "options": [
+        "Out of reverence for the priests of the LORD",
+        "They didn't believe Saul's accusation",
+        "They were afraid of Ahimelech's family"
+      ],
+      "correctAnswer": "Out of reverence for the priests of the LORD"
+    },
+    {
+      "id": "H82",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Doeg's attack on Nob was limited strictly to the priests themselves, sparing the rest of the town.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H83",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What did Abiathar do for David after escaping the massacre at Nob?",
+      "options": [
+        "Led David's army",
+        "Negotiated with Saul on David's behalf",
+        "Inquired of the LORD for him using the rescued ephod"
+      ],
+      "correctAnswer": "Inquired of the LORD for him using the rescued ephod"
+    },
+    {
+      "id": "H84",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Ahimelech defended himself to Saul by pointing out that he had inquired of God for David many times before without any accusation of wrongdoing.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H85",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Besides asking whether to fight for Keilah, what else did David ask through the ephod regarding that town?",
+      "options": [
+        "Whether Saul would spare his life",
+        "Whether Jonathan would join him",
+        "Whether its citizens would hand him over to Saul"
+      ],
+      "correctAnswer": "Whether its citizens would hand him over to Saul"
+    },
+    {
+      "id": "H86",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "The name 'Nabal' itself means 'fool' in Hebrew, foreshadowing his character in the story.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H87",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "How many loaves of bread did Abigail bring as part of her provisions to appease David?",
+      "options": [
+        "50",
+        "500",
+        "200"
+      ],
+      "correctAnswer": "200"
+    },
+    {
+      "id": "H88",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "Ten days after Abigail told Nabal what had happened, the LORD struck him and he ------.",
+      "options": [
+        "died",
+        "fled",
+        "recovered"
+      ],
+      "correctAnswer": "died"
+    },
+    {
+      "id": "H89",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Before Abigail intervened, David had intended to kill every male in Nabal's household.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H90",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "According to Achish, what special role did he promise to give David for life?",
+      "options": [
+        "Keeper of his head (personal bodyguard)",
+        "Chief tax collector",
+        "Royal scribe"
+      ],
+      "correctAnswer": "Keeper of his head (personal bodyguard)"
+    },
+    {
+      "id": "H91",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Saul had to disguise himself to visit the medium at Endor because he himself had earlier banned mediums from the land.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H92",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "The medium at Endor was initially afraid to help Saul, fearing it was a trap under his own law against mediums.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H93",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What did the spirit of Samuel say to Saul when he was conjured at Endor?",
+      "options": [
+        "Why have you disturbed me by bringing me up?",
+        "The LORD has forgiven you",
+        "Fear not, for I bring good news"
+      ],
+      "correctAnswer": "Why have you disturbed me by bringing me up?"
+    },
+    {
+      "id": "H94",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Saul had just finished a large feast shortly before visiting the medium at Endor.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H95",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What food did the medium at Endor prepare for Saul before he left?",
+      "options": [
+        "A fattened calf and unleavened bread",
+        "Only water and dried fruit",
+        "Fish and bread"
+      ],
+      "correctAnswer": "A fattened calf and unleavened bread"
+    },
+    {
+      "id": "H96",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Besides Jonathan, which other sons of Saul died with him at the battle of Mount Gilboa?",
+      "options": [
+        "Ish-bosheth and Mephibosheth",
+        "Merab's sons",
+        "Abinadab and Malchishua"
+      ],
+      "correctAnswer": "Abinadab and Malchishua"
+    },
+    {
+      "id": "H97",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "David's lament for Saul and Jonathan was recorded in an ancient collection called the Book of ------.",
+      "options": [
+        "Jashar",
+        "Judges",
+        "Chronicles"
+      ],
+      "correctAnswer": "Jashar"
+    },
+    {
+      "id": "H98",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "David forbade anyone from singing or teaching his lament for Saul and Jonathan.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H99",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "How many of David's 600 men were too exhausted to continue chasing the Amalekite raiders and stayed behind at a brook?",
+      "options": [
+        "200",
+        "50",
+        "400"
+      ],
+      "correctAnswer": "200"
+    },
+    {
+      "id": "H100",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "The brook where David's exhausted men stayed behind was called the Brook of ------.",
+      "options": [
+        "Jabbok",
+        "Kidron",
+        "Besor"
+      ],
+      "correctAnswer": "Besor"
+    },
+    {
+      "id": "H101",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "The Egyptian slave who guided David to the Amalekite raiders had been abandoned by his master because he had fallen ill.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H102",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What were the Amalekite raiders doing when David's men caught up with them?",
+      "options": [
+        "Preparing an ambush",
+        "Feasting and celebrating their plunder, caught off guard",
+        "Already fleeing across the border"
+      ],
+      "correctAnswer": "Feasting and celebrating their plunder, caught off guard"
+    },
+    {
+      "id": "H103",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "None of the Amalekite raiders survived David's attack.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H104",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What did David do with some of the recovered plunder from the Amalekites, beyond sharing it among his fighters?",
+      "options": [
+        "Kept it entirely for himself",
+        "Sent gifts to the elders of Judah",
+        "Returned it to the Amalekites"
+      ],
+      "correctAnswer": "Sent gifts to the elders of Judah"
+    },
+    {
+      "id": "H105",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "David's kingdom at its height, combining conquered territories, stretched from Egypt's border to the Euphrates River.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H106",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "David's list of mighty warriors distinguishes an elite inner group called 'the Three' from a larger group called 'the Thirty.'",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H107",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "Besides Zadok, who else served as priest under David according to his officials list?",
+      "options": [
+        "Gad",
+        "Abiathar",
+        "Nathan"
+      ],
+      "correctAnswer": "Abiathar"
+    },
+    {
+      "id": "H108",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "David's census was completed in a single afternoon.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H109",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "About how many men died in the plague that followed David's census?",
+      "options": [
+        "7,000",
+        "700,000",
+        "70,000"
+      ],
+      "correctAnswer": "70,000"
+    },
+    {
+      "id": "H110",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "David saw the angel of the LORD with an outstretched sword over ------ when the plague was finally stopped.",
+      "options": [
+        "Hebron",
+        "Jerusalem",
+        "Gilgal"
+      ],
+      "correctAnswer": "Jerusalem"
+    },
+    {
+      "id": "H111",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "David gathered materials for the Temple, including gold, silver, bronze, and iron, even though he knew he would not build it himself.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True"
+    },
+    {
+      "id": "H112",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "How did David say he received the detailed plans for the Temple that he handed to Solomon?",
+      "options": [
+        "From Hiram of Tyre's architects",
+        "By the Spirit, given to him in writing",
+        "From Egyptian temple priests"
+      ],
+      "correctAnswer": "By the Spirit, given to him in writing"
+    },
+    {
+      "id": "H113",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "David organized the priests into ------ divisions for their rotation of Temple service.",
+      "options": [
+        "twenty-four",
+        "seven",
+        "twelve"
+      ],
+      "correctAnswer": "twenty-four"
+    },
+    {
+      "id": "H114",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "David appointed no musicians for Temple worship, leaving that role entirely to Solomon.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H115",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What was unusual about the mother of Huram-abi, the master craftsman who cast the Temple's bronze furnishings?",
+      "options": [
+        "She was Solomon's own sister",
+        "She was an Israelite from the tribe of Naphtali (or Dan)",
+        "She was Egyptian royalty"
+      ],
+      "correctAnswer": "She was an Israelite from the tribe of Naphtali (or Dan)"
+    },
+    {
+      "id": "H116",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Solomon's Temple took longer to build than his own palace complex.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H117",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "What was notable about Solomon's annual gold income compared to his other sources of wealth?",
+      "options": [
+        "It was his only source of income",
+        "It came solely from taxing Israelite farmers",
+        "It was just one of several massive income streams, alongside trade and tribute from kings"
+      ],
+      "correctAnswer": "It was just one of several massive income streams, alongside trade and tribute from kings"
+    },
+    {
+      "id": "H118",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE",
+      "question": "Solomon's fleet brought back only gold and no other goods.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False"
+    },
+    {
+      "id": "H119",
+      "difficulty": "HARD",
+      "type": "MCQ",
+      "question": "According to 1 Kings, what ultimately motivated God to raise up adversaries like Hadad and Rezon against Solomon?",
+      "options": [
+        "Solomon's refusal to expand the Temple",
+        "Solomon's idolatry due to his foreign wives",
+        "Solomon's excessive taxation"
+      ],
+      "correctAnswer": "Solomon's idolatry due to his foreign wives"
+    },
+    {
+      "id": "H120",
+      "difficulty": "HARD",
+      "type": "FILL_BLANK",
+      "question": "Ahijah's prophecy promised Jeroboam that if he remained faithful, God would build him a lasting ------, just as He had promised David.",
+      "options": [
+        "temple",
+        "dynasty",
+        "army"
+      ],
+      "correctAnswer": "dynasty"
+    }
+  ]
+}
